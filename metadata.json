@@ -1,0 +1,5 @@
+{
+  "name": "SwingX Interactive Demo Suite",
+  "description": "Interactive web port of the SwingX GUI component library and demo suite, featuring AutoComplete, Decorators, DatePicker, ErrorPane, CollapsiblePane, BusyLabel, GradientChooser, JXGraph, and BlendComposite.",
+  "requestFramePermissions": []
+}

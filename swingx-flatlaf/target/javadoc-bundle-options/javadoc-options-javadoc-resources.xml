@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<javadocOptions>
+  <tags>
+    <tag>
+      <name>impl</name>
+      <head>This implementation:</head>
+      <placement>m</placement>
+    </tag>
+    <tag>
+      <name>status</name>
+      <head>API Status:</head>
+      <placement>t</placement>
+    </tag>
+  </tags>
+  <docletArtifacts>
+    <docletArtifact />
+  </docletArtifacts>
+  <tagletArtifacts>
+    <tagletArtifact />
+  </tagletArtifacts>
+  <javadocResourcesDirectory>src/main/javadoc</javadocResourcesDirectory>
+</javadocOptions>

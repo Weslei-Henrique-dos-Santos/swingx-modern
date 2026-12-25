@@ -1,0 +1,1042 @@
+cd /media/weslei-henrique/Projetos/Projetos/swingx-modern; JAVA_HOME=/usr/lib/jvm/java-26-openjdk-amd64 ./mvnw --no-transfer-progress install
+WARNING: A restricted method in java.lang.System has been called
+WARNING: java.lang.System::load has been called by org.fusesource.jansi.internal.JansiLoader in an unnamed module (file:/home/weslei-henrique/.m2/wrapper/dists/apache-maven-3.9.9-bin/33b4b2b4/apache-maven-3.9.9/lib/jansi-2.4.1.jar)
+WARNING: Use --enable-native-access=ALL-UNNAMED to avoid a warning for callers in this module
+WARNING: Restricted methods will be blocked in a future release unless native access is enabled
+
+WARNING: A terminally deprecated method in sun.misc.Unsafe has been called
+WARNING: sun.misc.Unsafe::objectFieldOffset has been called by com.google.common.util.concurrent.AbstractFuture$UnsafeAtomicHelper (file:/home/weslei-henrique/.m2/wrapper/dists/apache-maven-3.9.9-bin/33b4b2b4/apache-maven-3.9.9/lib/guava-33.2.1-jre.jar)
+WARNING: Please consider reporting this to the maintainers of class com.google.common.util.concurrent.AbstractFuture$UnsafeAtomicHelper
+WARNING: sun.misc.Unsafe::objectFieldOffset will be removed in a future release
+WARNING: Final field _cipher in class org.sonatype.plexus.components.sec.dispatcher.DefaultSecDispatcher has been mutated reflectively by class org.eclipse.sisu.bean.BeanPropertyField in unnamed module @478db956 (file:/home/weslei-henrique/.m2/wrapper/dists/apache-maven-3.9.9-bin/33b4b2b4/apache-maven-3.9.9/lib/org.eclipse.sisu.inject-0.9.0.M3.jar)
+WARNING: Use --enable-final-field-mutation=ALL-UNNAMED to avoid a warning
+WARNING: Mutating final fields will be blocked in a future release unless final field mutation is enabled
+Scanning for projects...
+Inspecting build with total of 18 modules
+Installing Central Publishing features
+------------------------------------------------------------------------
+Reactor Build Order:
+
+SwingX                                                             [pom]
+SwingX Maven Support                                               [jar]
+SwingX Test Support                                                [jar]
+SwingX Commons                                                     [jar]
+SwingX AutoComplete                                                [jar]
+Action Framework                                                   [jar]
+SwingX Painter Support                                             [jar]
+SwingX Graphics                                                    [jar]
+SwingX Look and Feel Support                                       [jar]
+SwingX Core                                                        [jar]
+SwingX Traversal                                                   [jar]
+SwingX BeanInfo                                                    [jar]
+SwingX FlatLaf Integration                                         [jar]
+SwingX Complete                                                    [jar]
+SwingX Demos                                                       [pom]
+SwingXSet                                                          [jar]
+Demo Content                                                       [jar]
+SwingX Demos Runner                                                [jar]
+
+---------------< com.github.wumpz.swingx:swingx-project >---------------
+Building SwingX 2.3-SNAPSHOT                                      [1/18]
+  from pom.xml
+--------------------------------[ pom ]---------------------------------
+
+--- enforcer:3.7.0:enforce (enforce-java) @ swingx-project ---
+Rule 0: org.apache.maven.enforcer.rules.version.RequireJavaVersion passed
+
+--- source:3.3.1:jar-no-fork (attach-sources) @ swingx-project ---
+
+--- javadoc:3.12.0:jar (attach-javadocs) @ swingx-project ---
+Not executing Javadoc as the project is not a Java classpath-capable package
+
+--- install:3.1.2:install (default-install) @ swingx-project ---
+Installing /media/weslei-henrique/Projetos/Projetos/swingx-modern/pom.xml to /home/weslei-henrique/.m2/repository/com/github/wumpz/swingx/swingx-project/2.3-SNAPSHOT/swingx-project-2.3-SNAPSHOT.pom
+
+------------< com.github.wumpz.swingx:swingx-mavensupport >-------------
+Building SwingX Maven Support 2.3-SNAPSHOT                        [2/18]
+  from swingx-mavensupport/pom.xml
+--------------------------------[ jar ]---------------------------------
+
+--- enforcer:3.7.0:enforce (enforce-java) @ swingx-mavensupport ---
+
+--- resources:3.3.1:resources (default-resources) @ swingx-mavensupport ---
+skip non existing resourceDirectory /media/weslei-henrique/Projetos/Projetos/swingx-modern/swingx-mavensupport/src/main/resources
+
+--- compiler:3.15.0:compile (default-compile) @ swingx-mavensupport ---
+Recompiling the module because of changed source code.
+Compiling 2 source files with javac [debug release 17] to target/classes
+Writing META-INF/services/javax.annotation.processing.Processor
+
+--- resources:3.3.1:testResources (default-testResources) @ swingx-mavensupport ---
+skip non existing resourceDirectory /media/weslei-henrique/Projetos/Projetos/swingx-modern/swingx-mavensupport/src/test/resources
+
+--- compiler:3.15.0:testCompile (default-testCompile) @ swingx-mavensupport ---
+No sources to compile
+
+--- surefire:3.5.5:test (default-test) @ swingx-mavensupport ---
+No tests to run.
+
+--- jar:3.5.0:jar (default-jar) @ swingx-mavensupport ---
+Building jar: /media/weslei-henrique/Projetos/Projetos/swingx-modern/swingx-mavensupport/target/swingx-mavensupport-2.3-SNAPSHOT.jar
+
+--- source:3.3.1:jar-no-fork (attach-sources) @ swingx-mavensupport ---
+Building jar: /media/weslei-henrique/Projetos/Projetos/swingx-modern/swingx-mavensupport/target/swingx-mavensupport-2.3-SNAPSHOT-sources.jar
+
+--- javadoc:3.12.0:jar (attach-javadocs) @ swingx-mavensupport ---
+Building jar: /media/weslei-henrique/Projetos/Projetos/swingx-modern/swingx-mavensupport/target/swingx-mavensupport-2.3-SNAPSHOT-javadoc.jar
+
+--- install:3.1.2:install (default-install) @ swingx-mavensupport ---
+Installing /media/weslei-henrique/Projetos/Projetos/swingx-modern/swingx-mavensupport/pom.xml to /home/weslei-henrique/.m2/repository/com/github/wumpz/swingx/swingx-mavensupport/2.3-SNAPSHOT/swingx-mavensupport-2.3-SNAPSHOT.pom
+Installing /media/weslei-henrique/Projetos/Projetos/swingx-modern/swingx-mavensupport/target/swingx-mavensupport-2.3-SNAPSHOT.jar to /home/weslei-henrique/.m2/repository/com/github/wumpz/swingx/swingx-mavensupport/2.3-SNAPSHOT/swingx-mavensupport-2.3-SNAPSHOT.jar
+Installing /media/weslei-henrique/Projetos/Projetos/swingx-modern/swingx-mavensupport/target/swingx-mavensupport-2.3-SNAPSHOT-sources.jar to /home/weslei-henrique/.m2/repository/com/github/wumpz/swingx/swingx-mavensupport/2.3-SNAPSHOT/swingx-mavensupport-2.3-SNAPSHOT-sources.jar
+Installing /media/weslei-henrique/Projetos/Projetos/swingx-modern/swingx-mavensupport/target/swingx-mavensupport-2.3-SNAPSHOT-javadoc.jar to /home/weslei-henrique/.m2/repository/com/github/wumpz/swingx/swingx-mavensupport/2.3-SNAPSHOT/swingx-mavensupport-2.3-SNAPSHOT-javadoc.jar
+
+-------------< com.github.wumpz.swingx:swingx-testsupport >-------------
+Building SwingX Test Support 2.3-SNAPSHOT                         [3/18]
+  from swingx-testsupport/pom.xml
+--------------------------------[ jar ]---------------------------------
+
+--- enforcer:3.7.0:enforce (enforce-java) @ swingx-testsupport ---
+
+--- resources:3.3.1:resources (default-resources) @ swingx-testsupport ---
+skip non existing resourceDirectory /media/weslei-henrique/Projetos/Projetos/swingx-modern/swingx-testsupport/src/main/resources
+
+--- compiler:3.15.0:compile (default-compile) @ swingx-testsupport ---
+Recompiling the module because of changed source code.
+Compiling 9 source files with javac [debug release 17] to target/classes
+
+--- resources:3.3.1:testResources (default-testResources) @ swingx-testsupport ---
+skip non existing resourceDirectory /media/weslei-henrique/Projetos/Projetos/swingx-modern/swingx-testsupport/src/test/resources
+
+--- compiler:3.15.0:testCompile (default-testCompile) @ swingx-testsupport ---
+Recompiling the module because of changed dependency.
+Compiling 3 source files with javac [debug release 17] to target/test-classes
+
+--- surefire:3.5.5:test (default-test) @ swingx-testsupport ---
+Using auto detected provider org.apache.maven.surefire.junitplatform.JUnitPlatformProvider
+
+-------------------------------------------------------
+ T E S T S
+-------------------------------------------------------
+Running org.jdesktop.test.matchers.EquivalentMatcherTest
+Running org.jdesktop.test.EDTRunnerTest
+Tests run: 3, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.161 s -- in org.jdesktop.test.matchers.EquivalentMatcherTest
+
+Results:
+
+Tests run: 4, Failures: 0, Errors: 0, Skipped: 0
+
+
+--- jar:3.5.0:jar (default-jar) @ swingx-testsupport ---
+Building jar: /media/weslei-henrique/Projetos/Projetos/swingx-modern/swingx-testsupport/target/swingx-testsupport-2.3-SNAPSHOT.jar
+
+--- source:3.3.1:jar-no-fork (attach-sources) @ swingx-testsupport ---
+Building jar: /media/weslei-henrique/Projetos/Projetos/swingx-modern/swingx-testsupport/target/swingx-testsupport-2.3-SNAPSHOT-sources.jar
+
+--- javadoc:3.12.0:jar (attach-javadocs) @ swingx-testsupport ---
+Building jar: /media/weslei-henrique/Projetos/Projetos/swingx-modern/swingx-testsupport/target/swingx-testsupport-2.3-SNAPSHOT-javadoc.jar
+
+--- install:3.1.2:install (default-install) @ swingx-testsupport ---
+Installing /media/weslei-henrique/Projetos/Projetos/swingx-modern/swingx-testsupport/pom.xml to /home/weslei-henrique/.m2/repository/com/github/wumpz/swingx/swingx-testsupport/2.3-SNAPSHOT/swingx-testsupport-2.3-SNAPSHOT.pom
+Installing /media/weslei-henrique/Projetos/Projetos/swingx-modern/swingx-testsupport/target/swingx-testsupport-2.3-SNAPSHOT.jar to /home/weslei-henrique/.m2/repository/com/github/wumpz/swingx/swingx-testsupport/2.3-SNAPSHOT/swingx-testsupport-2.3-SNAPSHOT.jar
+Installing /media/weslei-henrique/Projetos/Projetos/swingx-modern/swingx-testsupport/target/swingx-testsupport-2.3-SNAPSHOT-sources.jar to /home/weslei-henrique/.m2/repository/com/github/wumpz/swingx/swingx-testsupport/2.3-SNAPSHOT/swingx-testsupport-2.3-SNAPSHOT-sources.jar
+Installing /media/weslei-henrique/Projetos/Projetos/swingx-modern/swingx-testsupport/target/swingx-testsupport-2.3-SNAPSHOT-javadoc.jar to /home/weslei-henrique/.m2/repository/com/github/wumpz/swingx/swingx-testsupport/2.3-SNAPSHOT/swingx-testsupport-2.3-SNAPSHOT-javadoc.jar
+
+---------------< com.github.wumpz.swingx:swingx-common >----------------
+Building SwingX Commons 2.3-SNAPSHOT                              [4/18]
+  from swingx-common/pom.xml
+--------------------------------[ jar ]---------------------------------
+
+--- enforcer:3.7.0:enforce (enforce-java) @ swingx-common ---
+
+--- resources:3.3.1:resources (default-resources) @ swingx-common ---
+skip non existing resourceDirectory /media/weslei-henrique/Projetos/Projetos/swingx-modern/swingx-common/src/main/resources
+
+--- compiler:3.15.0:compile (default-compile) @ swingx-common ---
+Recompiling the module because of changed source code.
+Compiling 12 source files with javac [debug release 17] to target/classes
+/media/weslei-henrique/Projetos/Projetos/swingx-modern/swingx-common/src/main/java/org/jdesktop/swingx/util/Utilities.java: /media/weslei-henrique/Projetos/Projetos/swingx-modern/swingx-common/src/main/java/org/jdesktop/swingx/util/Utilities.java uses or overrides a deprecated API.
+/media/weslei-henrique/Projetos/Projetos/swingx-modern/swingx-common/src/main/java/org/jdesktop/swingx/util/Utilities.java: Recompile with -Xlint:deprecation for details.
+
+--- resources:3.3.1:testResources (default-testResources) @ swingx-common ---
+skip non existing resourceDirectory /media/weslei-henrique/Projetos/Projetos/swingx-modern/swingx-common/src/test/resources
+
+--- compiler:3.15.0:testCompile (default-testCompile) @ swingx-common ---
+Recompiling the module because of changed dependency.
+Compiling 7 source files with javac [debug release 17] to target/test-classes
+
+--- surefire:3.5.5:test (default-test) @ swingx-common ---
+Using auto detected provider org.apache.maven.surefire.junitplatform.JUnitPlatformProvider
+
+-------------------------------------------------------
+ T E S T S
+-------------------------------------------------------
+Running org.jdesktop.beans.AbstractBeanTest
+Running org.jdesktop.swingx.util.GraphicsUtilitiesTest
+Running org.jdesktop.swingx.util.OSTest
+Running org.jdesktop.swingx.util.ContractTest
+Mockito is currently self-attaching to enable the inline-mock-maker. This will no longer work in future releases of the JDK. Please add Mockito as an agent to your build as described in Mockito's documentation: https://javadoc.io/doc/org.mockito/mockito-core/latest/org.mockito/org/mockito/Mockito.html#0.3
+Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.055 s -- in org.jdesktop.swingx.util.ContractTest
+Running org.jdesktop.swingx.util.PaintUtilsTest
+Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.076 s -- in org.jdesktop.swingx.util.OSTest
+Running org.jdesktop.beans.AbstractSerializableBeanTest
+Running org.jdesktop.swingx.util.SeparatorTest
+Tests run: 3, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.099 s -- in org.jdesktop.swingx.util.SeparatorTest
+WARNING: A Java agent has been loaded dynamically (/home/weslei-henrique/.m2/repository/net/bytebuddy/byte-buddy-agent/1.17.7/byte-buddy-agent-1.17.7.jar)
+WARNING: If a serviceability tool is in use, please run with -XX:+EnableDynamicAgentLoading to hide this warning
+WARNING: If a serviceability tool is not in use, please run with -Djdk.instrument.traceUsage for more information
+WARNING: Dynamic loading of agents will be disallowed by default in a future release
+OpenJDK 64-Bit Server VM warning: Sharing is only supported for boot loader classes because bootstrap classpath has been appended
+Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.603 s -- in org.jdesktop.beans.AbstractBeanTest
+
+Results:
+
+Tests run: 15, Failures: 0, Errors: 0, Skipped: 0
+
+
+--- jar:3.5.0:jar (default-jar) @ swingx-common ---
+Building jar: /media/weslei-henrique/Projetos/Projetos/swingx-modern/swingx-common/target/swingx-common-2.3-SNAPSHOT.jar
+
+--- source:3.3.1:jar-no-fork (attach-sources) @ swingx-common ---
+Building jar: /media/weslei-henrique/Projetos/Projetos/swingx-modern/swingx-common/target/swingx-common-2.3-SNAPSHOT-sources.jar
+
+--- javadoc:3.12.0:jar (attach-javadocs) @ swingx-common ---
+Javadoc Warnings
+/media/weslei-henrique/Projetos/Projetos/swingx-modern/swingx-common/src/main/java/org/jdesktop/beans/AbstractBean.java:220: warning: invalid input: '<'
+* for (int i = 0; i < listeners.length; i++) {
+^
+/media/weslei-henrique/Projetos/Projetos/swingx-modern/swingx-common/src/main/java/org/jdesktop/swingx/util/GraphicsUtilities.java:88: warning: invalid input: '<'
+* @author Romain Guy <romain.guy@mac.com>
+^
+2 warnings
+Building jar: /media/weslei-henrique/Projetos/Projetos/swingx-modern/swingx-common/target/swingx-common-2.3-SNAPSHOT-javadoc.jar
+
+--- install:3.1.2:install (default-install) @ swingx-common ---
+Installing /media/weslei-henrique/Projetos/Projetos/swingx-modern/swingx-common/pom.xml to /home/weslei-henrique/.m2/repository/com/github/wumpz/swingx/swingx-common/2.3-SNAPSHOT/swingx-common-2.3-SNAPSHOT.pom
+Installing /media/weslei-henrique/Projetos/Projetos/swingx-modern/swingx-common/target/swingx-common-2.3-SNAPSHOT.jar to /home/weslei-henrique/.m2/repository/com/github/wumpz/swingx/swingx-common/2.3-SNAPSHOT/swingx-common-2.3-SNAPSHOT.jar
+Installing /media/weslei-henrique/Projetos/Projetos/swingx-modern/swingx-common/target/swingx-common-2.3-SNAPSHOT-sources.jar to /home/weslei-henrique/.m2/repository/com/github/wumpz/swingx/swingx-common/2.3-SNAPSHOT/swingx-common-2.3-SNAPSHOT-sources.jar
+Installing /media/weslei-henrique/Projetos/Projetos/swingx-modern/swingx-common/target/swingx-common-2.3-SNAPSHOT-javadoc.jar to /home/weslei-henrique/.m2/repository/com/github/wumpz/swingx/swingx-common/2.3-SNAPSHOT/swingx-common-2.3-SNAPSHOT-javadoc.jar
+
+------------< com.github.wumpz.swingx:swingx-autocomplete >-------------
+Building SwingX AutoComplete 2.3-SNAPSHOT                         [5/18]
+  from swingx-autocomplete/pom.xml
+--------------------------------[ jar ]---------------------------------
+
+--- enforcer:3.7.0:enforce (enforce-java) @ swingx-autocomplete ---
+
+--- resources:3.3.1:resources (default-resources) @ swingx-autocomplete ---
+skip non existing resourceDirectory /media/weslei-henrique/Projetos/Projetos/swingx-modern/swingx-autocomplete/src/main/resources
+
+--- compiler:3.15.0:compile (default-compile) @ swingx-autocomplete ---
+Recompiling the module because of changed dependency.
+Compiling 15 source files with javac [debug release 17] to target/classes
+
+--- resources:3.3.1:testResources (default-testResources) @ swingx-autocomplete ---
+skip non existing resourceDirectory /media/weslei-henrique/Projetos/Projetos/swingx-modern/swingx-autocomplete/src/test/resources
+
+--- compiler:3.15.0:testCompile (default-testCompile) @ swingx-autocomplete ---
+Recompiling the module because of changed dependency.
+Compiling 2 source files with javac [debug release 17] to target/test-classes
+/media/weslei-henrique/Projetos/Projetos/swingx-modern/swingx-autocomplete/src/test/java/org/jdesktop/swingx/autocomplete/AutoCompleteDecoratorTest.java: /media/weslei-henrique/Projetos/Projetos/swingx-modern/swingx-autocomplete/src/test/java/org/jdesktop/swingx/autocomplete/AutoCompleteDecoratorTest.java uses unchecked or unsafe operations.
+/media/weslei-henrique/Projetos/Projetos/swingx-modern/swingx-autocomplete/src/test/java/org/jdesktop/swingx/autocomplete/AutoCompleteDecoratorTest.java: Recompile with -Xlint:unchecked for details.
+
+--- surefire:3.5.5:test (default-test) @ swingx-autocomplete ---
+Using auto detected provider org.apache.maven.surefire.junitplatform.JUnitPlatformProvider
+
+-------------------------------------------------------
+ T E S T S
+-------------------------------------------------------
+Running org.jdesktop.swingx.autocomplete.AutoCompleteDocumentTest
+Running org.jdesktop.swingx.autocomplete.AutoCompleteDecoratorTest
+Tests run: 16, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.380 s -- in org.jdesktop.swingx.autocomplete.AutoCompleteDecoratorTest
+
+Results:
+
+Tests run: 17, Failures: 0, Errors: 0, Skipped: 0
+
+
+--- jar:3.5.0:jar (default-jar) @ swingx-autocomplete ---
+Building jar: /media/weslei-henrique/Projetos/Projetos/swingx-modern/swingx-autocomplete/target/swingx-autocomplete-2.3-SNAPSHOT.jar
+
+--- source:3.3.1:jar-no-fork (attach-sources) @ swingx-autocomplete ---
+Building jar: /media/weslei-henrique/Projetos/Projetos/swingx-modern/swingx-autocomplete/target/swingx-autocomplete-2.3-SNAPSHOT-sources.jar
+
+--- javadoc:3.12.0:jar (attach-javadocs) @ swingx-autocomplete ---
+Javadoc Warnings
+/media/weslei-henrique/Projetos/Projetos/swingx-modern/swingx-autocomplete/src/main/java/org/jdesktop/swingx/autocomplete/ListAdaptor.java:64: warning: reference not found: ObjectToStringConverter.DEFAULT_IMPLEMENTATION
+* @see ObjectToStringConverter.DEFAULT_IMPLEMENTATION
+^
+1 warning
+Building jar: /media/weslei-henrique/Projetos/Projetos/swingx-modern/swingx-autocomplete/target/swingx-autocomplete-2.3-SNAPSHOT-javadoc.jar
+
+--- install:3.1.2:install (default-install) @ swingx-autocomplete ---
+Installing /media/weslei-henrique/Projetos/Projetos/swingx-modern/swingx-autocomplete/pom.xml to /home/weslei-henrique/.m2/repository/com/github/wumpz/swingx/swingx-autocomplete/2.3-SNAPSHOT/swingx-autocomplete-2.3-SNAPSHOT.pom
+Installing /media/weslei-henrique/Projetos/Projetos/swingx-modern/swingx-autocomplete/target/swingx-autocomplete-2.3-SNAPSHOT.jar to /home/weslei-henrique/.m2/repository/com/github/wumpz/swingx/swingx-autocomplete/2.3-SNAPSHOT/swingx-autocomplete-2.3-SNAPSHOT.jar
+Installing /media/weslei-henrique/Projetos/Projetos/swingx-modern/swingx-autocomplete/target/swingx-autocomplete-2.3-SNAPSHOT-sources.jar to /home/weslei-henrique/.m2/repository/com/github/wumpz/swingx/swingx-autocomplete/2.3-SNAPSHOT/swingx-autocomplete-2.3-SNAPSHOT-sources.jar
+Installing /media/weslei-henrique/Projetos/Projetos/swingx-modern/swingx-autocomplete/target/swingx-autocomplete-2.3-SNAPSHOT-javadoc.jar to /home/weslei-henrique/.m2/repository/com/github/wumpz/swingx/swingx-autocomplete/2.3-SNAPSHOT/swingx-autocomplete-2.3-SNAPSHOT-javadoc.jar
+
+---------------< com.github.wumpz.swingx:swingx-action >----------------
+Building Action Framework 2.3-SNAPSHOT                            [6/18]
+  from swingx-action/pom.xml
+--------------------------------[ jar ]---------------------------------
+
+--- enforcer:3.7.0:enforce (enforce-java) @ swingx-action ---
+
+--- resources:3.3.1:resources (default-resources) @ swingx-action ---
+skip non existing resourceDirectory /media/weslei-henrique/Projetos/Projetos/swingx-modern/swingx-action/src/main/resources
+
+--- compiler:3.15.0:compile (default-compile) @ swingx-action ---
+Recompiling the module because of changed source code.
+Compiling 14 source files with javac [debug release 17] to target/classes
+org/jdesktop/swingx/action/AbstractActionExt.java:[237,55] Integer(int) in java.lang.Integer has been deprecated and marked for removal
+org/jdesktop/swingx/action/ActionFactory.java:[73,62] Integer(int) in java.lang.Integer has been deprecated and marked for removal
+org/jdesktop/swingx/action/ServerAction.java:[268,26] java.security.AccessControlException in java.security has been deprecated and marked for removal
+/media/weslei-henrique/Projetos/Projetos/swingx-modern/swingx-action/src/main/java/org/jdesktop/swingx/action/BoundAction.java: /media/weslei-henrique/Projetos/Projetos/swingx-modern/swingx-action/src/main/java/org/jdesktop/swingx/action/BoundAction.java uses or overrides a deprecated API.
+/media/weslei-henrique/Projetos/Projetos/swingx-modern/swingx-action/src/main/java/org/jdesktop/swingx/action/BoundAction.java: Recompile with -Xlint:deprecation for details.
+
+--- resources:3.3.1:testResources (default-testResources) @ swingx-action ---
+skip non existing resourceDirectory /media/weslei-henrique/Projetos/Projetos/swingx-modern/swingx-action/src/test/resources
+
+--- compiler:3.15.0:testCompile (default-testCompile) @ swingx-action ---
+Recompiling the module because of changed dependency.
+Compiling 8 source files with javac [debug release 17] to target/test-classes
+/media/weslei-henrique/Projetos/Projetos/swingx-modern/swingx-action/src/test/java/org/jdesktop/swingx/action/ActionIssues.java: /media/weslei-henrique/Projetos/Projetos/swingx-modern/swingx-action/src/test/java/org/jdesktop/swingx/action/ActionIssues.java uses or overrides a deprecated API.
+/media/weslei-henrique/Projetos/Projetos/swingx-modern/swingx-action/src/test/java/org/jdesktop/swingx/action/ActionIssues.java: Recompile with -Xlint:deprecation for details.
+
+--- surefire:3.5.5:test (default-test) @ swingx-action ---
+Using auto detected provider org.apache.maven.surefire.junitplatform.JUnitPlatformProvider
+
+-------------------------------------------------------
+ T E S T S
+-------------------------------------------------------
+Running org.jdesktop.swingx.action.BoundActionTest
+Running org.jdesktop.swingx.action.ServerActionTest
+Running org.jdesktop.swingx.action.AbstractActionExtTest
+Running org.jdesktop.swingx.action.ActionManagerTest
+Running org.jdesktop.swingx.action.TargetManagerTest
+Tests run: 4, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.236 s -- in org.jdesktop.swingx.action.BoundActionTest
+
+Results:
+
+Tests run: 27, Failures: 0, Errors: 0, Skipped: 0
+
+
+--- jar:3.5.0:jar (default-jar) @ swingx-action ---
+Building jar: /media/weslei-henrique/Projetos/Projetos/swingx-modern/swingx-action/target/swingx-action-2.3-SNAPSHOT.jar
+
+--- source:3.3.1:jar-no-fork (attach-sources) @ swingx-action ---
+Building jar: /media/weslei-henrique/Projetos/Projetos/swingx-modern/swingx-action/target/swingx-action-2.3-SNAPSHOT-sources.jar
+
+--- javadoc:3.12.0:jar (attach-javadocs) @ swingx-action ---
+Building jar: /media/weslei-henrique/Projetos/Projetos/swingx-modern/swingx-action/target/swingx-action-2.3-SNAPSHOT-javadoc.jar
+
+--- install:3.1.2:install (default-install) @ swingx-action ---
+Installing /media/weslei-henrique/Projetos/Projetos/swingx-modern/swingx-action/pom.xml to /home/weslei-henrique/.m2/repository/com/github/wumpz/swingx/swingx-action/2.3-SNAPSHOT/swingx-action-2.3-SNAPSHOT.pom
+Installing /media/weslei-henrique/Projetos/Projetos/swingx-modern/swingx-action/target/swingx-action-2.3-SNAPSHOT.jar to /home/weslei-henrique/.m2/repository/com/github/wumpz/swingx/swingx-action/2.3-SNAPSHOT/swingx-action-2.3-SNAPSHOT.jar
+Installing /media/weslei-henrique/Projetos/Projetos/swingx-modern/swingx-action/target/swingx-action-2.3-SNAPSHOT-sources.jar to /home/weslei-henrique/.m2/repository/com/github/wumpz/swingx/swingx-action/2.3-SNAPSHOT/swingx-action-2.3-SNAPSHOT-sources.jar
+Installing /media/weslei-henrique/Projetos/Projetos/swingx-modern/swingx-action/target/swingx-action-2.3-SNAPSHOT-javadoc.jar to /home/weslei-henrique/.m2/repository/com/github/wumpz/swingx/swingx-action/2.3-SNAPSHOT/swingx-action-2.3-SNAPSHOT-javadoc.jar
+
+--------------< com.github.wumpz.swingx:swingx-painters >---------------
+Building SwingX Painter Support 2.3-SNAPSHOT                      [7/18]
+  from swingx-painters/pom.xml
+--------------------------------[ jar ]---------------------------------
+
+--- enforcer:3.7.0:enforce (enforce-java) @ swingx-painters ---
+
+--- resources:3.3.1:resources (default-resources) @ swingx-painters ---
+skip non existing resourceDirectory /media/weslei-henrique/Projetos/Projetos/swingx-modern/swingx-painters/src/main/resources
+
+--- compiler:3.15.0:compile (default-compile) @ swingx-painters ---
+Recompiling the module because of changed dependency.
+Compiling 27 source files with javac [debug release 17] to target/classes
+Attempting to open manifest...
+Manifest does not exist...
+Attempting to create output manifest...
+Succeeded: /media/weslei-henrique/Projetos/Projetos/swingx-modern/swingx-painters/target/generated-sources/annotations/META-INF/MANIFEST.MF
+Appending Java-Beans to MANIFEST.MF
+[org.jdesktop.swingx.painter.AlphaPainter, org.jdesktop.swingx.painter.BusyPainter, org.jdesktop.swingx.painter.CheckerboardPainter, org.jdesktop.swingx.painter.CompoundPainter, org.jdesktop.swingx.painter.GlossPainter, org.jdesktop.swingx.painter.ImagePainter, org.jdesktop.swingx.painter.MattePainter, org.jdesktop.swingx.painter.PinstripePainter, org.jdesktop.swingx.painter.RectanglePainter, org.jdesktop.swingx.painter.ShapePainter, org.jdesktop.swingx.painter.TextPainter]
+org/jdesktop/swingx/painter/effects/AbstractAreaEffect.java:[284,72] Integer(int) in java.lang.Integer has been deprecated and marked for removal
+org/jdesktop/swingx/painter/effects/AbstractAreaEffect.java:[284,100] Integer(int) in java.lang.Integer has been deprecated and marked for removal
+org/jdesktop/swingx/painter/effects/AbstractAreaEffect.java:[307,73] Integer(int) in java.lang.Integer has been deprecated and marked for removal
+org/jdesktop/swingx/painter/effects/AbstractAreaEffect.java:[307,102] Integer(int) in java.lang.Integer has been deprecated and marked for removal
+org/jdesktop/swingx/painter/effects/AbstractAreaEffect.java:[331,54] Boolean(boolean) in java.lang.Boolean has been deprecated and marked for removal
+org/jdesktop/swingx/painter/effects/AbstractAreaEffect.java:[331,89] Boolean(boolean) in java.lang.Boolean has been deprecated and marked for removal
+org/jdesktop/swingx/painter/effects/AbstractAreaEffect.java:[378,52] Boolean(boolean) in java.lang.Boolean has been deprecated and marked for removal
+org/jdesktop/swingx/painter/effects/AbstractAreaEffect.java:[378,85] Boolean(boolean) in java.lang.Boolean has been deprecated and marked for removal
+org/jdesktop/swingx/painter/effects/AbstractAreaEffect.java:[401,73] Boolean(boolean) in java.lang.Boolean has been deprecated and marked for removal
+org/jdesktop/swingx/painter/effects/AbstractAreaEffect.java:[401,102] Boolean(boolean) in java.lang.Boolean has been deprecated and marked for removal
+/media/weslei-henrique/Projetos/Projetos/swingx-modern/swingx-painters/src/main/java/org/jdesktop/swingx/painter/CompoundPainter.java: /media/weslei-henrique/Projetos/Projetos/swingx-modern/swingx-painters/src/main/java/org/jdesktop/swingx/painter/CompoundPainter.java uses unchecked or unsafe operations.
+/media/weslei-henrique/Projetos/Projetos/swingx-modern/swingx-painters/src/main/java/org/jdesktop/swingx/painter/CompoundPainter.java: Recompile with -Xlint:unchecked for details.
+
+--- resources:3.3.1:testResources (default-testResources) @ swingx-painters ---
+skip non existing resourceDirectory /media/weslei-henrique/Projetos/Projetos/swingx-modern/swingx-painters/src/test/resources
+
+--- compiler:3.15.0:testCompile (default-testCompile) @ swingx-painters ---
+Recompiling the module because of changed dependency.
+Compiling 15 source files with javac [debug release 17] to target/test-classes
+
+--- surefire:3.5.5:test (default-test) @ swingx-painters ---
+Using auto detected provider org.apache.maven.surefire.junitplatform.JUnitPlatformProvider
+
+-------------------------------------------------------
+ T E S T S
+-------------------------------------------------------
+Running org.jdesktop.swingx.painter.BusyPainterTest
+Running org.jdesktop.swingx.painter.GlossPainterTest
+Running org.jdesktop.swingx.painter.CheckerboardPainterTest
+Running org.jdesktop.swingx.painter.PinstripePainterTest
+Running org.jdesktop.swingx.painter.AbstractPainterTest
+Mockito is currently self-attaching to enable the inline-mock-maker. This will no longer work in future releases of the JDK. Please add Mockito as an agent to your build as described in Mockito's documentation: https://javadoc.io/doc/org.mockito/mockito-core/latest/org.mockito/org/mockito/Mockito.html#0.3
+Mockito is currently self-attaching to enable the inline-mock-maker. This will no longer work in future releases of the JDK. Please add Mockito as an agent to your build as described in Mockito's documentation: https://javadoc.io/doc/org.mockito/mockito-core/latest/org.mockito/org/mockito/Mockito.html#0.3
+Mockito is currently self-attaching to enable the inline-mock-maker. This will no longer work in future releases of the JDK. Please add Mockito as an agent to your build as described in Mockito's documentation: https://javadoc.io/doc/org.mockito/mockito-core/latest/org.mockito/org/mockito/Mockito.html#0.3
+Mockito is currently self-attaching to enable the inline-mock-maker. This will no longer work in future releases of the JDK. Please add Mockito as an agent to your build as described in Mockito's documentation: https://javadoc.io/doc/org.mockito/mockito-core/latest/org.mockito/org/mockito/Mockito.html#0.3
+Running org.jdesktop.swingx.painter.AbstractLayoutPainterTest
+Running org.jdesktop.swingx.painter.AbstractAreaPainterTest
+Running org.jdesktop.swingx.painter.CompoundPainterTest
+Running org.jdesktop.swingx.painter.MattePainterTest
+Mockito is currently self-attaching to enable the inline-mock-maker. This will no longer work in future releases of the JDK. Please add Mockito as an agent to your build as described in Mockito's documentation: https://javadoc.io/doc/org.mockito/mockito-core/latest/org.mockito/org/mockito/Mockito.html#0.3
+Running org.jdesktop.swingx.painter.RectanglePainterTest
+Running org.jdesktop.swingx.painter.effects.AllEffectTest
+Mockito is currently self-attaching to enable the inline-mock-maker. This will no longer work in future releases of the JDK. Please add Mockito as an agent to your build as described in Mockito's documentation: https://javadoc.io/doc/org.mockito/mockito-core/latest/org.mockito/org/mockito/Mockito.html#0.3
+Mockito is currently self-attaching to enable the inline-mock-maker. This will no longer work in future releases of the JDK. Please add Mockito as an agent to your build as described in Mockito's documentation: https://javadoc.io/doc/org.mockito/mockito-core/latest/org.mockito/org/mockito/Mockito.html#0.3
+Running org.jdesktop.swingx.painter.ImagePainterTest
+Mockito is currently self-attaching to enable the inline-mock-maker. This will no longer work in future releases of the JDK. Please add Mockito as an agent to your build as described in Mockito's documentation: https://javadoc.io/doc/org.mockito/mockito-core/latest/org.mockito/org/mockito/Mockito.html#0.3
+Mockito is currently self-attaching to enable the inline-mock-maker. This will no longer work in future releases of the JDK. Please add Mockito as an agent to your build as described in Mockito's documentation: https://javadoc.io/doc/org.mockito/mockito-core/latest/org.mockito/org/mockito/Mockito.html#0.3
+WARNING: A Java agent has been loaded dynamically (/home/weslei-henrique/.m2/repository/net/bytebuddy/byte-buddy-agent/1.17.7/byte-buddy-agent-1.17.7.jar)
+WARNING: If a serviceability tool is in use, please run with -XX:+EnableDynamicAgentLoading to hide this warning
+WARNING: If a serviceability tool is not in use, please run with -Djdk.instrument.traceUsage for more information
+WARNING: Dynamic loading of agents will be disallowed by default in a future release
+Mockito is currently self-attaching to enable the inline-mock-maker. This will no longer work in future releases of the JDK. Please add Mockito as an agent to your build as described in Mockito's documentation: https://javadoc.io/doc/org.mockito/mockito-core/latest/org.mockito/org/mockito/Mockito.html#0.3
+Tests run: 5, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.237 s -- in org.jdesktop.swingx.painter.effects.AllEffectTest
+WARNING: A Java agent has been loaded dynamically (/home/weslei-henrique/.m2/repository/net/bytebuddy/byte-buddy-agent/1.17.7/byte-buddy-agent-1.17.7.jar)
+WARNING: If a serviceability tool is in use, please run with -XX:+EnableDynamicAgentLoading to hide this warning
+WARNING: If a serviceability tool is not in use, please run with -Djdk.instrument.traceUsage for more information
+WARNING: Dynamic loading of agents will be disallowed by default in a future release
+OpenJDK 64-Bit Server VM warning: Sharing is only supported for boot loader classes because bootstrap classpath has been appended
+WARNING: A Java agent has been loaded dynamically (/home/weslei-henrique/.m2/repository/net/bytebuddy/byte-buddy-agent/1.17.7/byte-buddy-agent-1.17.7.jar)
+WARNING: If a serviceability tool is in use, please run with -XX:+EnableDynamicAgentLoading to hide this warning
+WARNING: If a serviceability tool is not in use, please run with -Djdk.instrument.traceUsage for more information
+WARNING: Dynamic loading of agents will be disallowed by default in a future release
+OpenJDK 64-Bit Server VM warning: Sharing is only supported for boot loader classes because bootstrap classpath has been appended
+OpenJDK 64-Bit Server VM warning: Sharing is only supported for boot loader classes because bootstrap classpath has been appended
+WARNING: A Java agent has been loaded dynamically (/home/weslei-henrique/.m2/repository/net/bytebuddy/byte-buddy-agent/1.17.7/byte-buddy-agent-1.17.7.jar)
+WARNING: If a serviceability tool is in use, please run with -XX:+EnableDynamicAgentLoading to hide this warning
+WARNING: If a serviceability tool is not in use, please run with -Djdk.instrument.traceUsage for more information
+WARNING: Dynamic loading of agents will be disallowed by default in a future release
+WARNING: A Java agent has been loaded dynamically (/home/weslei-henrique/.m2/repository/net/bytebuddy/byte-buddy-agent/1.17.7/byte-buddy-agent-1.17.7.jar)
+WARNING: If a serviceability tool is in use, please run with -XX:+EnableDynamicAgentLoading to hide this warning
+WARNING: If a serviceability tool is not in use, please run with -Djdk.instrument.traceUsage for more information
+WARNING: Dynamic loading of agents will be disallowed by default in a future release
+WARNING: A Java agent has been loaded dynamically (/home/weslei-henrique/.m2/repository/net/bytebuddy/byte-buddy-agent/1.17.7/byte-buddy-agent-1.17.7.jar)
+WARNING: If a serviceability tool is in use, please run with -XX:+EnableDynamicAgentLoading to hide this warning
+WARNING: If a serviceability tool is not in use, please run with -Djdk.instrument.traceUsage for more information
+WARNING: Dynamic loading of agents will be disallowed by default in a future release
+OpenJDK 64-Bit Server VM warning: Sharing is only supported for boot loader classes because bootstrap classpath has been appended
+OpenJDK 64-Bit Server VM warning: Sharing is only supported for boot loader classes because bootstrap classpath has been appended
+Mockito is currently self-attaching to enable the inline-mock-maker. This will no longer work in future releases of the JDK. Please add Mockito as an agent to your build as described in Mockito's documentation: https://javadoc.io/doc/org.mockito/mockito-core/latest/org.mockito/org/mockito/Mockito.html#0.3
+OpenJDK 64-Bit Server VM warning: Sharing is only supported for boot loader classes because bootstrap classpath has been appended
+WARNING: A Java agent has been loaded dynamically (/home/weslei-henrique/.m2/repository/net/bytebuddy/byte-buddy-agent/1.17.7/byte-buddy-agent-1.17.7.jar)
+WARNING: If a serviceability tool is in use, please run with -XX:+EnableDynamicAgentLoading to hide this warning
+WARNING: If a serviceability tool is not in use, please run with -Djdk.instrument.traceUsage for more information
+WARNING: Dynamic loading of agents will be disallowed by default in a future release
+WARNING: A Java agent has been loaded dynamically (/home/weslei-henrique/.m2/repository/net/bytebuddy/byte-buddy-agent/1.17.7/byte-buddy-agent-1.17.7.jar)
+WARNING: If a serviceability tool is in use, please run with -XX:+EnableDynamicAgentLoading to hide this warning
+WARNING: If a serviceability tool is not in use, please run with -Djdk.instrument.traceUsage for more information
+WARNING: Dynamic loading of agents will be disallowed by default in a future release
+WARNING: A Java agent has been loaded dynamically (/home/weslei-henrique/.m2/repository/net/bytebuddy/byte-buddy-agent/1.17.7/byte-buddy-agent-1.17.7.jar)
+WARNING: If a serviceability tool is in use, please run with -XX:+EnableDynamicAgentLoading to hide this warning
+WARNING: If a serviceability tool is not in use, please run with -Djdk.instrument.traceUsage for more information
+WARNING: Dynamic loading of agents will be disallowed by default in a future release
+WARNING: A Java agent has been loaded dynamically (/home/weslei-henrique/.m2/repository/net/bytebuddy/byte-buddy-agent/1.17.7/byte-buddy-agent-1.17.7.jar)
+WARNING: If a serviceability tool is in use, please run with -XX:+EnableDynamicAgentLoading to hide this warning
+WARNING: If a serviceability tool is not in use, please run with -Djdk.instrument.traceUsage for more information
+WARNING: Dynamic loading of agents will be disallowed by default in a future release
+OpenJDK 64-Bit Server VM warning: Sharing is only supported for boot loader classes because bootstrap classpath has been appended
+OpenJDK 64-Bit Server VM warning: Sharing is only supported for boot loader classes because bootstrap classpath has been appended
+OpenJDK 64-Bit Server VM warning: Sharing is only supported for boot loader classes because bootstrap classpath has been appended
+OpenJDK 64-Bit Server VM warning: Sharing is only supported for boot loader classes because bootstrap classpath has been appended
+WARNING: A Java agent has been loaded dynamically (/home/weslei-henrique/.m2/repository/net/bytebuddy/byte-buddy-agent/1.17.7/byte-buddy-agent-1.17.7.jar)
+WARNING: If a serviceability tool is in use, please run with -XX:+EnableDynamicAgentLoading to hide this warning
+WARNING: If a serviceability tool is not in use, please run with -Djdk.instrument.traceUsage for more information
+WARNING: Dynamic loading of agents will be disallowed by default in a future release
+OpenJDK 64-Bit Server VM warning: Sharing is only supported for boot loader classes because bootstrap classpath has been appended
+Tests run: 12, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 2.859 s -- in org.jdesktop.swingx.painter.ImagePainterTest
+
+Results:
+
+Tests run: 141, Failures: 0, Errors: 0, Skipped: 1
+
+
+--- jar:3.5.0:jar (default-jar) @ swingx-painters ---
+Building jar: /media/weslei-henrique/Projetos/Projetos/swingx-modern/swingx-painters/target/swingx-painters-2.3-SNAPSHOT.jar
+
+--- source:3.3.1:jar-no-fork (attach-sources) @ swingx-painters ---
+Building jar: /media/weslei-henrique/Projetos/Projetos/swingx-modern/swingx-painters/target/swingx-painters-2.3-SNAPSHOT-sources.jar
+
+--- javadoc:3.12.0:jar (attach-javadocs) @ swingx-painters ---
+Javadoc Warnings
+/media/weslei-henrique/Projetos/Projetos/swingx-modern/swingx-painters/src/main/java/org/jdesktop/swingx/painter/CheckerboardPainter.java:99: warning: invalid input: '<'
+* Specifies the squareSize of the squares. By default, it is 8. A squareSize of <=
+^
+/media/weslei-henrique/Projetos/Projetos/swingx-modern/swingx-painters/src/main/java/org/jdesktop/swingx/painter/GlossPainter.java:48: warning: invalid input: '<'
+* @author Romain Guy <romain.guy@mac.com>
+^
+/media/weslei-henrique/Projetos/Projetos/swingx-modern/swingx-painters/src/main/java/org/jdesktop/swingx/painter/GlossPainter.java:48: warning: invalid input: '<'
+* @author Romain Guy <romain.guy@mac.com>
+^
+/media/weslei-henrique/Projetos/Projetos/swingx-modern/swingx-painters/src/main/java/org/jdesktop/swingx/painter/PinstripePainter.java:175: warning: invalid input: '<'
+* Sets the angle, in degrees, at which to paint the pinstripes. If the given angle is < 0 or >
+^
+4 warnings
+Building jar: /media/weslei-henrique/Projetos/Projetos/swingx-modern/swingx-painters/target/swingx-painters-2.3-SNAPSHOT-javadoc.jar
+
+--- install:3.1.2:install (default-install) @ swingx-painters ---
+Installing /media/weslei-henrique/Projetos/Projetos/swingx-modern/swingx-painters/pom.xml to /home/weslei-henrique/.m2/repository/com/github/wumpz/swingx/swingx-painters/2.3-SNAPSHOT/swingx-painters-2.3-SNAPSHOT.pom
+Installing /media/weslei-henrique/Projetos/Projetos/swingx-modern/swingx-painters/target/swingx-painters-2.3-SNAPSHOT.jar to /home/weslei-henrique/.m2/repository/com/github/wumpz/swingx/swingx-painters/2.3-SNAPSHOT/swingx-painters-2.3-SNAPSHOT.jar
+Installing /media/weslei-henrique/Projetos/Projetos/swingx-modern/swingx-painters/target/swingx-painters-2.3-SNAPSHOT-sources.jar to /home/weslei-henrique/.m2/repository/com/github/wumpz/swingx/swingx-painters/2.3-SNAPSHOT/swingx-painters-2.3-SNAPSHOT-sources.jar
+Installing /media/weslei-henrique/Projetos/Projetos/swingx-modern/swingx-painters/target/swingx-painters-2.3-SNAPSHOT-javadoc.jar to /home/weslei-henrique/.m2/repository/com/github/wumpz/swingx/swingx-painters/2.3-SNAPSHOT/swingx-painters-2.3-SNAPSHOT-javadoc.jar
+
+--------------< com.github.wumpz.swingx:swingx-graphics >---------------
+Building SwingX Graphics 2.3-SNAPSHOT                             [8/18]
+  from swingx-graphics/pom.xml
+--------------------------------[ jar ]---------------------------------
+
+--- enforcer:3.7.0:enforce (enforce-java) @ swingx-graphics ---
+
+--- resources:3.3.1:resources (default-resources) @ swingx-graphics ---
+skip non existing resourceDirectory /media/weslei-henrique/Projetos/Projetos/swingx-modern/swingx-graphics/src/main/resources
+
+--- compiler:3.15.0:compile (default-compile) @ swingx-graphics ---
+Recompiling the module because of changed dependency.
+Compiling 16 source files with javac [debug release 17] to target/classes
+org/jdesktop/swingx/graphics/ShadowRenderer.java:[263,73] Integer(int) in java.lang.Integer has been deprecated and marked for removal
+org/jdesktop/swingx/graphics/ShadowRenderer.java:[263,95] Integer(int) in java.lang.Integer has been deprecated and marked for removal
+/media/weslei-henrique/Projetos/Projetos/swingx-modern/swingx-graphics/src/main/java/org/jdesktop/swingx/graphics/Graphics2DFacade.java: /media/weslei-henrique/Projetos/Projetos/swingx-modern/swingx-graphics/src/main/java/org/jdesktop/swingx/graphics/Graphics2DFacade.java uses or overrides a deprecated API.
+/media/weslei-henrique/Projetos/Projetos/swingx-modern/swingx-graphics/src/main/java/org/jdesktop/swingx/graphics/Graphics2DFacade.java: Recompile with -Xlint:deprecation for details.
+
+--- resources:3.3.1:testResources (default-testResources) @ swingx-graphics ---
+Copying 30 resources from src/test/resources to target/test-classes
+
+--- compiler:3.15.0:testCompile (default-testCompile) @ swingx-graphics ---
+Recompiling the module because of changed dependency.
+Compiling 4 source files with javac [debug release 17] to target/test-classes
+
+--- surefire:3.5.5:test (default-test) @ swingx-graphics ---
+Using auto detected provider org.apache.maven.surefire.junitplatform.JUnitPlatformProvider
+
+-------------------------------------------------------
+ T E S T S
+-------------------------------------------------------
+Running org.jdesktop.swingx.graphics.FilterCompositeTest
+Running org.jdesktop.swingx.geom.Star2DTest
+Running org.jdesktop.swingx.geom.Morphing2DTest
+Running org.jdesktop.swingx.graphics.BlendCompositeTest
+Tests run: 4, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.073 s -- in org.jdesktop.swingx.geom.Morphing2DTest
+Mockito is currently self-attaching to enable the inline-mock-maker. This will no longer work in future releases of the JDK. Please add Mockito as an agent to your build as described in Mockito's documentation: https://javadoc.io/doc/org.mockito/mockito-core/latest/org.mockito/org/mockito/Mockito.html#0.3
+OpenJDK 64-Bit Server VM warning: Sharing is only supported for boot loader classes because bootstrap classpath has been appended
+WARNING: A Java agent has been loaded dynamically (/home/weslei-henrique/.m2/repository/net/bytebuddy/byte-buddy-agent/1.17.7/byte-buddy-agent-1.17.7.jar)
+WARNING: If a serviceability tool is in use, please run with -XX:+EnableDynamicAgentLoading to hide this warning
+WARNING: If a serviceability tool is not in use, please run with -Djdk.instrument.traceUsage for more information
+WARNING: Dynamic loading of agents will be disallowed by default in a future release
+Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.549 s -- in org.jdesktop.swingx.graphics.FilterCompositeTest
+
+Results:
+
+Tests run: 56, Failures: 0, Errors: 0, Skipped: 0
+
+
+--- jar:3.5.0:jar (default-jar) @ swingx-graphics ---
+Building jar: /media/weslei-henrique/Projetos/Projetos/swingx-modern/swingx-graphics/target/swingx-graphics-2.3-SNAPSHOT.jar
+
+--- source:3.3.1:jar-no-fork (attach-sources) @ swingx-graphics ---
+Building jar: /media/weslei-henrique/Projetos/Projetos/swingx-modern/swingx-graphics/target/swingx-graphics-2.3-SNAPSHOT-sources.jar
+
+--- javadoc:3.12.0:jar (attach-javadocs) @ swingx-graphics ---
+Javadoc Warnings
+/media/weslei-henrique/Projetos/Projetos/swingx-modern/swingx-graphics/src/main/java/org/jdesktop/swingx/image/AbstractFilter.java:51: warning: invalid input: '<'
+* @author Romain Guy <romain.guy@mac.com>
+^
+/media/weslei-henrique/Projetos/Projetos/swingx-modern/swingx-graphics/src/main/java/org/jdesktop/swingx/graphics/BlendComposite.java:97: warning: invalid input: '<'
+* @author Romain Guy <romain.guy@mac.com>
+^
+/media/weslei-henrique/Projetos/Projetos/swingx-modern/swingx-graphics/src/main/java/org/jdesktop/swingx/graphics/BlendComposite.java:105: warning: invalid input: '<'
+* @author Romain Guy <romain.guy@mac.com>
+^
+/media/weslei-henrique/Projetos/Projetos/swingx-modern/swingx-graphics/src/main/java/org/jdesktop/swingx/image/ColorTintFilter.java:59: warning: invalid input: '<'
+* @author Romain Guy <romain.guy@mac.com>
+^
+/media/weslei-henrique/Projetos/Projetos/swingx-modern/swingx-graphics/src/main/java/org/jdesktop/swingx/graphics/ColorUtilities.java:43: warning: invalid input: '<'
+* @author Romain Guy <romain.guy@mac.com>
+^
+/media/weslei-henrique/Projetos/Projetos/swingx-modern/swingx-graphics/src/main/java/org/jdesktop/swingx/image/FastBlurFilter.java:52: warning: invalid input: '<'
+* @author Romain Guy <romain.guy@mac.com>
+^
+/media/weslei-henrique/Projetos/Projetos/swingx-modern/swingx-graphics/src/main/java/org/jdesktop/swingx/geom/Morphing2D.java:40: warning: invalid input: '<'
+* @author Romain Guy <romain.guy@mac.com> (Maintainer)
+^
+/media/weslei-henrique/Projetos/Projetos/swingx-modern/swingx-graphics/src/main/java/org/jdesktop/swingx/graphics/ReflectionRenderer.java:105: warning: invalid input: '<'
+* @author Romain Guy <romain.guy@mac.com>
+^
+/media/weslei-henrique/Projetos/Projetos/swingx-modern/swingx-graphics/src/main/java/org/jdesktop/swingx/graphics/ShadowRenderer.java:85: warning: invalid input: '<'
+* @author Romain Guy <romain.guy@mac.com>
+^
+/media/weslei-henrique/Projetos/Projetos/swingx-modern/swingx-graphics/src/main/java/org/jdesktop/swingx/image/StackBlurFilter.java:52: warning: invalid input: '<'
+* @author Romain Guy <romain.guy@mac.com>
+^
+/media/weslei-henrique/Projetos/Projetos/swingx-modern/swingx-graphics/src/main/java/org/jdesktop/swingx/geom/Star2D.java:52: warning: invalid input: '<'
+* @author Romain Guy <romain.guy@mac.com>
+^
+/media/weslei-henrique/Projetos/Projetos/swingx-modern/swingx-graphics/src/main/java/org/jdesktop/swingx/geom/Star2D.java:74: warning: invalid input: '<'
+* @throws IllegalArgumentException if <code>branchesCount<code> is < 3 or
+^
+12 warnings
+Building jar: /media/weslei-henrique/Projetos/Projetos/swingx-modern/swingx-graphics/target/swingx-graphics-2.3-SNAPSHOT-javadoc.jar
+
+--- install:3.1.2:install (default-install) @ swingx-graphics ---
+Installing /media/weslei-henrique/Projetos/Projetos/swingx-modern/swingx-graphics/pom.xml to /home/weslei-henrique/.m2/repository/com/github/wumpz/swingx/swingx-graphics/2.3-SNAPSHOT/swingx-graphics-2.3-SNAPSHOT.pom
+Installing /media/weslei-henrique/Projetos/Projetos/swingx-modern/swingx-graphics/target/swingx-graphics-2.3-SNAPSHOT.jar to /home/weslei-henrique/.m2/repository/com/github/wumpz/swingx/swingx-graphics/2.3-SNAPSHOT/swingx-graphics-2.3-SNAPSHOT.jar
+Installing /media/weslei-henrique/Projetos/Projetos/swingx-modern/swingx-graphics/target/swingx-graphics-2.3-SNAPSHOT-sources.jar to /home/weslei-henrique/.m2/repository/com/github/wumpz/swingx/swingx-graphics/2.3-SNAPSHOT/swingx-graphics-2.3-SNAPSHOT-sources.jar
+Installing /media/weslei-henrique/Projetos/Projetos/swingx-modern/swingx-graphics/target/swingx-graphics-2.3-SNAPSHOT-javadoc.jar to /home/weslei-henrique/.m2/repository/com/github/wumpz/swingx/swingx-graphics/2.3-SNAPSHOT/swingx-graphics-2.3-SNAPSHOT-javadoc.jar
+
+----------------< com.github.wumpz.swingx:swingx-plaf >-----------------
+Building SwingX Look and Feel Support 2.3-SNAPSHOT                [9/18]
+  from swingx-plaf/pom.xml
+--------------------------------[ jar ]---------------------------------
+
+--- enforcer:3.7.0:enforce (enforce-java) @ swingx-plaf ---
+
+--- resources:3.3.1:resources (default-resources) @ swingx-plaf ---
+Copying 12 resources from src/main/resources to target/classes
+
+--- compiler:3.15.0:compile (default-compile) @ swingx-plaf ---
+Recompiling the module because of changed dependency.
+Compiling 22 source files with javac [debug release 17] to target/classes
+Writing META-INF/services/org.jdesktop.swingx.plaf.LookAndFeelAddons
+
+--- resources:3.3.1:testResources (default-testResources) @ swingx-plaf ---
+Copying 1 resource from src/test/resources to target/test-classes
+
+--- compiler:3.15.0:testCompile (default-testCompile) @ swingx-plaf ---
+Recompiling the module because of changed dependency.
+Compiling 7 source files with javac [debug release 17] to target/test-classes
+org/jdesktop/swingx/plaf/LookAndFeelAddonsSandboxDebug.java:[43,33] java.security.AccessController in java.security has been deprecated and marked for removal
+org/jdesktop/swingx/plaf/LookAndFeelAddonsSandboxOnTest.java:[44,27] java.security.AccessController in java.security has been deprecated and marked for removal
+org/jdesktop/swingx/plaf/LookAndFeelAddonsSandboxOnTest.java:[65,17] java.security.AccessController in java.security has been deprecated and marked for removal
+org/jdesktop/swingx/plaf/LookAndFeelAddonsSandboxOnTest.java:[122,37] getSecurityManager() in java.lang.System has been deprecated and marked for removal
+org/jdesktop/swingx/plaf/LookAndFeelAddonsSandboxOnTest.java:[139,47] java.lang.SecurityManager in java.lang has been deprecated and marked for removal
+org/jdesktop/swingx/plaf/LookAndFeelAddonsSandboxOnTest.java:[139,23] setSecurityManager(java.lang.SecurityManager) in java.lang.System has been deprecated and marked for removal
+org/jdesktop/swingx/plaf/LookAndFeelAddonsSandboxOnTest.java:[166,31] setSecurityManager(java.lang.SecurityManager) in java.lang.System has been deprecated and marked for removal
+
+--- surefire:3.5.5:test (default-test) @ swingx-plaf ---
+Using auto detected provider org.apache.maven.surefire.junitplatform.JUnitPlatformProvider
+
+-------------------------------------------------------
+ T E S T S
+-------------------------------------------------------
+Running org.jdesktop.swingx.plaf.AbstractUIChangeHandlerTest
+Running org.jdesktop.swingx.plaf.LookAndFeelAddonsSandboxTest
+Running org.jdesktop.swingx.plaf.UIManagerExtTest
+Running org.jdesktop.swingx.plaf.LookAndFeelAddonsTest
+Running org.jdesktop.swingx.plaf.LookAndFeelAddonsSandboxOnTest
+Running org.jdesktop.swingx.plaf.DefaultsListTest
+Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.362 s -- in org.jdesktop.swingx.plaf.LookAndFeelAddonsSandboxTest
+
+Results:
+
+Tests run: 33, Failures: 0, Errors: 0, Skipped: 7
+
+
+--- jar:3.5.0:jar (default-jar) @ swingx-plaf ---
+Building jar: /media/weslei-henrique/Projetos/Projetos/swingx-modern/swingx-plaf/target/swingx-plaf-2.3-SNAPSHOT.jar
+
+--- source:3.3.1:jar-no-fork (attach-sources) @ swingx-plaf ---
+Building jar: /media/weslei-henrique/Projetos/Projetos/swingx-modern/swingx-plaf/target/swingx-plaf-2.3-SNAPSHOT-sources.jar
+
+--- javadoc:3.12.0:jar (attach-javadocs) @ swingx-plaf ---
+Javadoc Warnings
+/media/weslei-henrique/Projetos/Projetos/swingx-modern/swingx-plaf/src/main/java/org/jdesktop/swingx/plaf/AbstractComponentAddon.java:227: warning: invalid input: '&fs'
+* @return true if the current look and feel is one of JGoodies Plastic l&fs
+^
+/media/weslei-henrique/Projetos/Projetos/swingx-modern/swingx-plaf/src/main/java/org/jdesktop/swingx/plaf/AbstractComponentAddon.java:234: warning: invalid input: '&f'
+* @return true if the current look and feel is Synth l&f
+^
+/media/weslei-henrique/Projetos/Projetos/swingx-modern/swingx-plaf/src/main/java/org/jdesktop/swingx/plaf/UIManagerExt.java:51: warning: invalid input: '&F'
+* {@code UIDefaults}. This class handles SwingX-specific L&F needs, such as
+^
+3 warnings
+Building jar: /media/weslei-henrique/Projetos/Projetos/swingx-modern/swingx-plaf/target/swingx-plaf-2.3-SNAPSHOT-javadoc.jar
+
+--- install:3.1.2:install (default-install) @ swingx-plaf ---
+Installing /media/weslei-henrique/Projetos/Projetos/swingx-modern/swingx-plaf/pom.xml to /home/weslei-henrique/.m2/repository/com/github/wumpz/swingx/swingx-plaf/2.3-SNAPSHOT/swingx-plaf-2.3-SNAPSHOT.pom
+Installing /media/weslei-henrique/Projetos/Projetos/swingx-modern/swingx-plaf/target/swingx-plaf-2.3-SNAPSHOT.jar to /home/weslei-henrique/.m2/repository/com/github/wumpz/swingx/swingx-plaf/2.3-SNAPSHOT/swingx-plaf-2.3-SNAPSHOT.jar
+Installing /media/weslei-henrique/Projetos/Projetos/swingx-modern/swingx-plaf/target/swingx-plaf-2.3-SNAPSHOT-sources.jar to /home/weslei-henrique/.m2/repository/com/github/wumpz/swingx/swingx-plaf/2.3-SNAPSHOT/swingx-plaf-2.3-SNAPSHOT-sources.jar
+Installing /media/weslei-henrique/Projetos/Projetos/swingx-modern/swingx-plaf/target/swingx-plaf-2.3-SNAPSHOT-javadoc.jar to /home/weslei-henrique/.m2/repository/com/github/wumpz/swingx/swingx-plaf/2.3-SNAPSHOT/swingx-plaf-2.3-SNAPSHOT-javadoc.jar
+
+----------------< com.github.wumpz.swingx:swingx-core >-----------------
+Building SwingX Core 2.3-SNAPSHOT                                [10/18]
+  from swingx-core/pom.xml
+--------------------------------[ jar ]---------------------------------
+
+--- enforcer:3.7.0:enforce (enforce-java) @ swingx-core ---
+
+--- resources:3.3.1:resources (default-resources) @ swingx-core ---
+Copying 107 resources from src/main/resources to target/classes
+
+--- compiler:3.15.0:compile (default-compile) @ swingx-core ---
+Recompiling the module because of changed dependency.
+Compiling 342 source files with javac [debug release 17] to target/classes
+Attempting to open manifest...
+Manifest does not exist...
+Attempting to create output manifest...
+Succeeded: /media/weslei-henrique/Projetos/Projetos/swingx-modern/swingx-core/target/generated-sources/annotations/META-INF/MANIFEST.MF
+Appending Java-Beans to MANIFEST.MF
+[org.jdesktop.swingx.HorizontalLayout, org.jdesktop.swingx.JXBusyLabel, org.jdesktop.swingx.JXButton, org.jdesktop.swingx.JXCollapsiblePane, org.jdesktop.swingx.JXColorSelectionButton, org.jdesktop.swingx.JXComboBox, org.jdesktop.swingx.JXDatePicker, org.jdesktop.swingx.JXDialog, org.jdesktop.swingx.JXEditorPane, org.jdesktop.swingx.JXErrorPane, org.jdesktop.swingx.JXFindBar, org.jdesktop.swingx.JXFindPanel, org.jdesktop.swingx.JXFormattedTextField, org.jdesktop.swingx.JXFrame, org.jdesktop.swingx.JXGradientChooser, org.jdesktop.swingx.JXGraph, org.jdesktop.swingx.JXHeader, org.jdesktop.swingx.JXHyperlink, org.jdesktop.swingx.JXImageView, org.jdesktop.swingx.JXLabel, org.jdesktop.swingx.JXList, org.jdesktop.swingx.JXLoginPane, org.jdesktop.swingx.JXMonthView, org.jdesktop.swingx.JXMultiSplitPane, org.jdesktop.swingx.JXMultiThumbSlider, org.jdesktop.swingx.JXPanel, org.jdesktop.swingx.JXRadioGroup, org.jdesktop.swingx.JXRootPane, org.jdesktop.swingx.JXSearchField, org.jdesktop.swingx.JXSearchPanel, org.jdesktop.swingx.JXStatusBar, org.jdesktop.swingx.JXTable, org.jdesktop.swingx.JXTableHeader, org.jdesktop.swingx.JXTaskPane, org.jdesktop.swingx.JXTaskPaneContainer, org.jdesktop.swingx.JXTextArea, org.jdesktop.swingx.JXTextField, org.jdesktop.swingx.JXTipOfTheDay, org.jdesktop.swingx.JXTitledPanel, org.jdesktop.swingx.JXTitledSeparator, org.jdesktop.swingx.JXTree, org.jdesktop.swingx.JXTreeTable, org.jdesktop.swingx.VerticalLayout, org.jdesktop.swingx.auth.DefaultUserNameStore, org.jdesktop.swingx.auth.JAASLoginService, org.jdesktop.swingx.auth.JDBCLoginService, org.jdesktop.swingx.border.DropShadowBorder, org.jdesktop.swingx.border.IconBorder, org.jdesktop.swingx.border.MatteBorderExt]
+org/jdesktop/swingx/search/RecentSearches.java:[67,34] java.security.AccessControlException in java.security has been deprecated and marked for removal
+/media/weslei-henrique/Projetos/Projetos/swingx-modern/swingx-core/src/main/java/org/jdesktop/swingx/JXList.java: Some input files use or override a deprecated API.
+/media/weslei-henrique/Projetos/Projetos/swingx-modern/swingx-core/src/main/java/org/jdesktop/swingx/JXList.java: Recompile with -Xlint:deprecation for details.
+/media/weslei-henrique/Projetos/Projetos/swingx-modern/swingx-core/src/main/java/org/jdesktop/swingx/JXPanel.java: Some input files use unchecked or unsafe operations.
+/media/weslei-henrique/Projetos/Projetos/swingx-modern/swingx-core/src/main/java/org/jdesktop/swingx/JXPanel.java: Recompile with -Xlint:unchecked for details.
+
+--- resources:3.3.1:testResources (default-testResources) @ swingx-core ---
+Copying 25 resources from src/test/resources to target/test-classes
+
+--- compiler:3.15.0:testCompile (default-testCompile) @ swingx-core ---
+Recompiling the module because of changed dependency.
+Compiling 237 source files with javac [debug release 17] to target/test-classes
+org/jdesktop/swingx/search/FindTest.java:[406,27] getSecurityManager() in java.lang.System has been deprecated and marked for removal
+org/jdesktop/swingx/JXTableUnitTest.java:[3716,44] Float(double) in java.lang.Float has been deprecated and marked for removal
+org/jdesktop/swingx/JXTableUnitTest.java:[3730,45] Float(double) in java.lang.Float has been deprecated and marked for removal
+org/jdesktop/swingx/JXTableUnitTest.java:[3766,46] Integer(int) in java.lang.Integer has been deprecated and marked for removal
+org/jdesktop/swingx/JXTableUnitTest.java:[3766,84] Boolean(boolean) in java.lang.Boolean has been deprecated and marked for removal
+org/jdesktop/swingx/JXTableVisualCheck.java:[1314,46] Float(double) in java.lang.Float has been deprecated and marked for removal
+org/jdesktop/swingx/JXTableVisualCheck.java:[1372,46] Float(double) in java.lang.Float has been deprecated and marked for removal
+org/jdesktop/swingx/test/ComponentTreeTableModel.java:[168,38] Integer(int) in java.lang.Integer has been deprecated and marked for removal
+org/jdesktop/swingx/table/NumberEditorExtIssues.java:[178,45] Double(double) in java.lang.Double has been deprecated and marked for removal
+org/jdesktop/swingx/table/NumberEditorExtIssues.java:[259,17] Integer(java.lang.String) in java.lang.Integer has been deprecated and marked for removal
+org/jdesktop/swingx/table/NumberEditorExtTest.java:[230,39] Long(long) in java.lang.Long has been deprecated and marked for removal
+org/jdesktop/swingx/table/NumberEditorExtTest.java:[241,45] Float(float) in java.lang.Float has been deprecated and marked for removal
+org/jdesktop/swingx/table/NumberEditorExtTest.java:[252,46] Float(float) in java.lang.Float has been deprecated and marked for removal
+org/jdesktop/swingx/table/NumberEditorExtTest.java:[283,39] Integer(int) in java.lang.Integer has been deprecated and marked for removal
+/media/weslei-henrique/Projetos/Projetos/swingx-modern/swingx-core/src/test/java/org/jdesktop/swingx/JXDatePickerVisualCheck.java: Some input files use or override a deprecated API.
+/media/weslei-henrique/Projetos/Projetos/swingx-modern/swingx-core/src/test/java/org/jdesktop/swingx/JXDatePickerVisualCheck.java: Recompile with -Xlint:deprecation for details.
+/media/weslei-henrique/Projetos/Projetos/swingx-modern/swingx-core/src/test/java/org/jdesktop/swingx/JListIssues.java: Some input files use unchecked or unsafe operations.
+/media/weslei-henrique/Projetos/Projetos/swingx-modern/swingx-core/src/test/java/org/jdesktop/swingx/JListIssues.java: Recompile with -Xlint:unchecked for details.
+
+--- surefire:3.5.5:test (default-test) @ swingx-core ---
+Using auto detected provider org.apache.maven.surefire.junitplatform.JUnitPlatformProvider
+
+-------------------------------------------------------
+ T E S T S
+-------------------------------------------------------
+Running org.jdesktop.swingx.VerticalLayoutTest
+Running org.jdesktop.swingx.treetable.DefaultMutableTreeTableNodeUnitTest
+Running org.jdesktop.swingx.treetable.AbstractTreeTableModelUnitTest
+Running org.jdesktop.swingx.border.MatteBorderExtUnitTest
+Running org.jdesktop.swingx.tree.TreeUtilitiesTest
+Tests run: 10, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.286 s -- in org.jdesktop.swingx.treetable.DefaultMutableTreeTableNodeUnitTest
+Running org.jdesktop.swingx.XLocalizeTest
+Running org.jdesktop.swingx.action.TargetableActionTest
+Running org.jdesktop.swingx.tree.TreeModelSupportTest
+Running org.jdesktop.swingx.treetable.TreeTableModelTest
+Running org.jdesktop.swingx.calendar.CalendarUtilsTest
+Running org.jdesktop.swingx.calendar.DaySelectionModelTest
+Running org.jdesktop.swingx.util.WindowUtilsTest
+Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.275 s -- in org.jdesktop.swingx.border.MatteBorderExtUnitTest
+Running org.jdesktop.swingx.treetable.DefaultTreeTableModelUnitTest
+Tests run: 7, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.336 s -- in org.jdesktop.swingx.treetable.AbstractTreeTableModelUnitTest
+Running org.jdesktop.swingx.calendar.DatePickerFormatterTest
+Running org.jdesktop.swingx.border.IconBorderTest
+Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.335 s -- in org.jdesktop.swingx.action.TargetableActionTest
+Running org.jdesktop.swingx.calendar.DefaultDateSelectionModelTest
+Tests run: 13, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 1.785 s -- in org.jdesktop.swingx.XLocalizeTest
+Running org.jdesktop.swingx.combobox.EnumComboBoxModelUnitTest
+Running org.jdesktop.swingx.decorator.TableColumnExtAsHighlighterClientTest
+Running org.jdesktop.swingx.calendar.SingleDaySelectionModelTest
+Running org.jdesktop.swingx.decorator.TableAsHighlighterClientTest
+Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.194 s -- in org.jdesktop.swingx.combobox.EnumComboBoxModelUnitTest
+Running org.jdesktop.swingx.decorator.ListAsHighlighterClientTest
+Running org.jdesktop.swingx.decorator.HighlighterTest
+Running org.jdesktop.swingx.decorator.TreeAsHighlighterClientTest
+Mockito is currently self-attaching to enable the inline-mock-maker. This will no longer work in future releases of the JDK. Please add Mockito as an agent to your build as described in Mockito's documentation: https://javadoc.io/doc/org.mockito/mockito-core/latest/org.mockito/org/mockito/Mockito.html#0.3
+Running org.jdesktop.swingx.decorator.HighlightPredicateTest
+Running org.jdesktop.swingx.decorator.ComponentAdapterClientTest
+Tests run: 13, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 2.601 s -- in org.jdesktop.swingx.calendar.DatePickerFormatterTest
+Running org.jdesktop.swingx.decorator.CompoundHighlighterTest
+WARNING: A Java agent has been loaded dynamically (/home/weslei-henrique/.m2/repository/net/bytebuddy/byte-buddy-agent/1.17.7/byte-buddy-agent-1.17.7.jar)
+WARNING: If a serviceability tool is in use, please run with -XX:+EnableDynamicAgentLoading to hide this warning
+WARNING: If a serviceability tool is not in use, please run with -Djdk.instrument.traceUsage for more information
+WARNING: Dynamic loading of agents will be disallowed by default in a future release
+Running org.jdesktop.swingx.decorator.UIColorHighlighterTest
+Running org.jdesktop.swingx.decorator.ComponentAdapterTest
+Mockito is currently self-attaching to enable the inline-mock-maker. This will no longer work in future releases of the JDK. Please add Mockito as an agent to your build as described in Mockito's documentation: https://javadoc.io/doc/org.mockito/mockito-core/latest/org.mockito/org/mockito/Mockito.html#0.3
+OpenJDK 64-Bit Server VM warning: Sharing is only supported for boot loader classes because bootstrap classpath has been appended
+Mockito is currently self-attaching to enable the inline-mock-maker. This will no longer work in future releases of the JDK. Please add Mockito as an agent to your build as described in Mockito's documentation: https://javadoc.io/doc/org.mockito/mockito-core/latest/org.mockito/org/mockito/Mockito.html#0.3
+Mockito is currently self-attaching to enable the inline-mock-maker. This will no longer work in future releases of the JDK. Please add Mockito as an agent to your build as described in Mockito's documentation: https://javadoc.io/doc/org.mockito/mockito-core/latest/org.mockito/org/mockito/Mockito.html#0.3
+Tests run: 20, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.679 s -- in org.jdesktop.swingx.decorator.CompoundHighlighterTest
+WARNING: A Java agent has been loaded dynamically (/home/weslei-henrique/.m2/repository/net/bytebuddy/byte-buddy-agent/1.17.7/byte-buddy-agent-1.17.7.jar)
+WARNING: If a serviceability tool is in use, please run with -XX:+EnableDynamicAgentLoading to hide this warning
+WARNING: If a serviceability tool is not in use, please run with -Djdk.instrument.traceUsage for more information
+WARNING: Dynamic loading of agents will be disallowed by default in a future release
+OpenJDK 64-Bit Server VM warning: Sharing is only supported for boot loader classes because bootstrap classpath has been appended
+WARNING: A Java agent has been loaded dynamically (/home/weslei-henrique/.m2/repository/net/bytebuddy/byte-buddy-agent/1.17.7/byte-buddy-agent-1.17.7.jar)
+WARNING: If a serviceability tool is in use, please run with -XX:+EnableDynamicAgentLoading to hide this warning
+WARNING: If a serviceability tool is not in use, please run with -Djdk.instrument.traceUsage for more information
+WARNING: Dynamic loading of agents will be disallowed by default in a future release
+OpenJDK 64-Bit Server VM warning: Sharing is only supported for boot loader classes because bootstrap classpath has been appended
+WARNING: A Java agent has been loaded dynamically (/home/weslei-henrique/.m2/repository/net/bytebuddy/byte-buddy-agent/1.17.7/byte-buddy-agent-1.17.7.jar)
+WARNING: If a serviceability tool is in use, please run with -XX:+EnableDynamicAgentLoading to hide this warning
+WARNING: If a serviceability tool is not in use, please run with -Djdk.instrument.traceUsage for more information
+WARNING: Dynamic loading of agents will be disallowed by default in a future release
+Running org.jdesktop.swingx.event.CompoundFocusListenerTest
+OpenJDK 64-Bit Server VM warning: Sharing is only supported for boot loader classes because bootstrap classpath has been appended
+Tests run: 10, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 1.732 s -- in org.jdesktop.swingx.decorator.ComponentAdapterClientTest
+Running org.jdesktop.swingx.event.KeyBindingDispatcherTest
+Tests run: 65, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 2.311 s -- in org.jdesktop.swingx.decorator.HighlighterTest
+Running org.jdesktop.swingx.event.WeakEventListenerListTest
+Tests run: 13, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 2.618 s -- in org.jdesktop.swingx.decorator.TreeAsHighlighterClientTest
+Running org.jdesktop.swingx.hyperlink.HyperlinkActionTest
+Running org.jdesktop.swingx.HorizontalLayoutTest
+Running org.jdesktop.swingx.FindTest
+Running org.jdesktop.swingx.GTKTest
+Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.375 s -- in org.jdesktop.swingx.HorizontalLayoutTest
+Running org.jdesktop.swingx.JXButtonTest
+Running org.jdesktop.swingx.JXComboBoxTest
+Tests run: 3, Failures: 0, Errors: 0, Skipped: 3, Time elapsed: 0.143 s -- in org.jdesktop.swingx.JXButtonTest
+Running org.jdesktop.swingx.JXCollapsiblePaneTest
+Tests run: 5, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.860 s -- in org.jdesktop.swingx.FindTest
+Running org.jdesktop.swingx.JXLabelVisualTest
+Running org.jdesktop.swingx.JXFrameTest
+Running org.jdesktop.swingx.JXDatePickerTest
+Running org.jdesktop.swingx.JXEditorPaneTest
+Mockito is currently self-attaching to enable the inline-mock-maker. This will no longer work in future releases of the JDK. Please add Mockito as an agent to your build as described in Mockito's documentation: https://javadoc.io/doc/org.mockito/mockito-core/latest/org.mockito/org/mockito/Mockito.html#0.3
+Tests run: 12, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.979 s -- in org.jdesktop.swingx.JXComboBoxTest
+Running org.jdesktop.swingx.JXImageViewTest
+Running org.jdesktop.swingx.JXLabelTest
+Running org.jdesktop.swingx.JXHyperlinkTest
+Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.523 s -- in org.jdesktop.swingx.JXFrameTest
+WARNING: A Java agent has been loaded dynamically (/home/weslei-henrique/.m2/repository/net/bytebuddy/byte-buddy-agent/1.17.7/byte-buddy-agent-1.17.7.jar)
+WARNING: If a serviceability tool is in use, please run with -XX:+EnableDynamicAgentLoading to hide this warning
+WARNING: If a serviceability tool is not in use, please run with -Djdk.instrument.traceUsage for more information
+WARNING: Dynamic loading of agents will be disallowed by default in a future release
+Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.365 s -- in org.jdesktop.swingx.JXImageViewTest
+OpenJDK 64-Bit Server VM warning: Sharing is only supported for boot loader classes because bootstrap classpath has been appended
+Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.511 s -- in org.jdesktop.swingx.JXLabelTest
+Running org.jdesktop.swingx.JXListTest
+Running org.jdesktop.swingx.JXMonthViewTest
+Running org.jdesktop.swingx.JXMultiSplitPaneUnitTest
+Running org.jdesktop.swingx.JXPanelTest
+Running org.jdesktop.swingx.JXRootPaneTest
+Tests run: 13, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 1.198 s -- in org.jdesktop.swingx.JXHyperlinkTest
+dez. 14, 2026 6:59:04 AM org.jdesktop.test.TestUtils assertPropertyChangeEvent
+INFORMAÇÕES: events: autoCreateRowSorter :: rowSorter :: 
+Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.642 s -- in org.jdesktop.swingx.JXMultiSplitPaneUnitTest
+Running org.jdesktop.swingx.JXSearchFieldTest
+Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 2.642 s -- in org.jdesktop.swingx.JXCollapsiblePaneTest
+Running org.jdesktop.swingx.JXTaskPaneContainerTest
+Tests run: 19, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.891 s -- in org.jdesktop.swingx.JXPanelTest
+Running org.jdesktop.swingx.JXStatusBarTest
+Tests run: 10, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 1.096 s -- in org.jdesktop.swingx.JXRootPaneTest
+Running org.jdesktop.swingx.JXTaskPaneTest
+Tests run: 5, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.611 s -- in org.jdesktop.swingx.JXTaskPaneContainerTest
+Running org.jdesktop.swingx.JXTableUnitTest
+dez. 14, 2026 6:59:05 AM org.jdesktop.test.TestUtils assertPropertyChangeEvent
+INFORMAÇÕES: events: timeZone :: monthView :: linkPanel :: 
+dez. 14, 2026 6:59:05 AM org.jdesktop.test.TestUtils assertPropertyChangeEvent
+INFORMAÇÕES: events: linkPanel :: timeZone :: linkPanel :: 
+Running org.jdesktop.swingx.JXTableHeaderTest
+Running org.jdesktop.swingx.JXTipOfTheDayTest
+Running org.jdesktop.swingx.JXHeaderTest
+dez. 14, 2026 6:59:05 AM org.jdesktop.test.TestUtils assertPropertyChangeEvent
+INFORMAÇÕES: events: timeZone :: flaggedDates :: today :: firstDisplayedDay :: 
+dez. 14, 2026 6:59:05 AM org.jdesktop.test.TestUtils assertPropertyChangeEvent
+INFORMAÇÕES: events: componentInputMapEnabled :: _WhenInFocusedWindow :: 
+dez. 14, 2026 6:59:05 AM org.jdesktop.test.TestUtils assertPropertyChangeEvent
+INFORMAÇÕES: events: componentInputMapEnabled :: _WhenInFocusedWindow :: 
+dez. 14, 2026 6:59:05 AM org.jdesktop.test.TestUtils assertPropertyChangeEvent
+INFORMAÇÕES: events: linkPanel :: timeZone :: linkPanel :: 
+java.awt.event.ActionEvent[ACTION_PERFORMED,cmd=search,when=1797245945839,modifiers=] on org.jdesktop.swingx.JXSearchFieldTest$1[,0,0,0x0,invalid,layout=org.jdesktop.swingx.plaf.SearchFieldUI$1,alignmentX=0.0,alignmentY=0.0,border=org.jdesktop.swingx.plaf.SearchFieldUI$1 (java.awt.Insets[top=2,left=18,bottom=3,right=19]): javax.swing.plaf.BorderUIResource$CompoundBorderUIResource@45efc20d,flags=296,maximumSize=,minimumSize=,preferredSize=,caretColor=sun.swing.PrintColorUIResource[r=51,g=51,b=51],disabledTextColor=javax.swing.plaf.ColorUIResource[r=184,g=207,b=229],editable=true,margin=javax.swing.plaf.InsetsUIResource[top=0,left=0,bottom=0,right=0],selectedTextColor=sun.swing.PrintColorUIResource[r=51,g=51,b=51],selectionColor=javax.swing.plaf.ColorUIResource[r=184,g=207,b=229],columns=0,columnWidth=0,command=,horizontalAlignment=LEADING]
+Tests run: 5, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.720 s -- in org.jdesktop.swingx.JXTaskPaneTest
+java.awt.event.ActionEvent[ACTION_PERFORMED,cmd=test,when=1797245946119,modifiers=] on org.jdesktop.swingx.JXSearchFieldTest$1[,0,0,0x0,invalid,layout=org.jdesktop.swingx.plaf.SearchFieldUI$1,alignmentX=0.0,alignmentY=0.0,border=org.jdesktop.swingx.plaf.SearchFieldUI$1 (java.awt.Insets[top=2,left=2,bottom=3,right=3]): javax.swing.plaf.BorderUIResource$CompoundBorderUIResource@45efc20d,flags=296,maximumSize=,minimumSize=,preferredSize=,caretColor=sun.swing.PrintColorUIResource[r=51,g=51,b=51],disabledTextColor=javax.swing.plaf.ColorUIResource[r=184,g=207,b=229],editable=true,margin=javax.swing.plaf.InsetsUIResource[top=0,left=0,bottom=0,right=0],selectedTextColor=sun.swing.PrintColorUIResource[r=51,g=51,b=51],selectionColor=javax.swing.plaf.ColorUIResource[r=184,g=207,b=229],columns=0,columnWidth=0,command=,horizontalAlignment=LEADING]
+java.awt.event.ActionEvent[ACTION_PERFORMED,cmd=test,when=1797245946193,modifiers=] on org.jdesktop.swingx.JXSearchFieldTest$1[,0,0,0x0,invalid,layout=org.jdesktop.swingx.plaf.SearchFieldUI$1,alignmentX=0.0,alignmentY=0.0,border=org.jdesktop.swingx.plaf.SearchFieldUI$1 (java.awt.Insets[top=2,left=2,bottom=3,right=3]): javax.swing.plaf.BorderUIResource$CompoundBorderUIResource@45efc20d,flags=296,maximumSize=,minimumSize=,preferredSize=,caretColor=sun.swing.PrintColorUIResource[r=51,g=51,b=51],disabledTextColor=javax.swing.plaf.ColorUIResource[r=184,g=207,b=229],editable=true,margin=javax.swing.plaf.InsetsUIResource[top=0,left=0,bottom=0,right=0],selectedTextColor=sun.swing.PrintColorUIResource[r=51,g=51,b=51],selectionColor=javax.swing.plaf.ColorUIResource[r=184,g=207,b=229],columns=0,columnWidth=0,command=,horizontalAlignment=LEADING]
+Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 1.140 s -- in org.jdesktop.swingx.JXStatusBarTest
+java.awt.event.ActionEvent[ACTION_PERFORMED,cmd=search,when=1797245946286,modifiers=] on org.jdesktop.swingx.JXSearchFieldTest$1[,0,0,0x0,invalid,layout=org.jdesktop.swingx.plaf.SearchFieldUI$1,alignmentX=0.0,alignmentY=0.0,border=org.jdesktop.swingx.plaf.SearchFieldUI$1 (java.awt.Insets[top=2,left=2,bottom=3,right=3]): javax.swing.plaf.BorderUIResource$CompoundBorderUIResource@45efc20d,flags=296,maximumSize=,minimumSize=,preferredSize=,caretColor=sun.swing.PrintColorUIResource[r=51,g=51,b=51],disabledTextColor=javax.swing.plaf.ColorUIResource[r=184,g=207,b=229],editable=true,margin=javax.swing.plaf.InsetsUIResource[top=0,left=0,bottom=0,right=0],selectedTextColor=sun.swing.PrintColorUIResource[r=51,g=51,b=51],selectionColor=javax.swing.plaf.ColorUIResource[r=184,g=207,b=229],columns=0,columnWidth=0,command=,horizontalAlignment=LEADING]
+dez. 14, 2026 6:59:06 AM org.jdesktop.test.TestUtils assertPropertyChangeEvent
+INFORMAÇÕES: events: linkPanel :: timeZone :: linkPanel :: 
+java.awt.event.ActionEvent[ACTION_PERFORMED,cmd=search2,when=1797245946388,modifiers=] on org.jdesktop.swingx.JXSearchFieldTest$1[,0,0,0x0,invalid,layout=org.jdesktop.swingx.plaf.SearchFieldUI$1,alignmentX=0.0,alignmentY=0.0,border=org.jdesktop.swingx.plaf.SearchFieldUI$1 (java.awt.Insets[top=2,left=2,bottom=3,right=3]): javax.swing.plaf.BorderUIResource$CompoundBorderUIResource@45efc20d,flags=296,maximumSize=,minimumSize=,preferredSize=,caretColor=sun.swing.PrintColorUIResource[r=51,g=51,b=51],disabledTextColor=javax.swing.plaf.ColorUIResource[r=184,g=207,b=229],editable=true,margin=javax.swing.plaf.InsetsUIResource[top=0,left=0,bottom=0,right=0],selectedTextColor=sun.swing.PrintColorUIResource[r=51,g=51,b=51],selectionColor=javax.swing.plaf.ColorUIResource[r=184,g=207,b=229],columns=0,columnWidth=0,command=,horizontalAlignment=LEADING]
+Running org.jdesktop.swingx.JXTitledSeparatorTest
+Tests run: 26, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 2.147 s -- in org.jdesktop.swingx.JXSearchFieldTest
+WARNING: Use of the three-letter time zone ID "AGT" is deprecated and it will be removed in a future release
+dez. 14, 2026 6:59:06 AM org.jdesktop.test.TestUtils assertPropertyChangeEvent
+INFORMAÇÕES: events: timeZone :: today :: firstDisplayedDay :: 
+Running org.jdesktop.swingx.JXTitledPanelTest
+Tests run: 104, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 4.475 s -- in org.jdesktop.swingx.JXDatePickerTest
+Running org.jdesktop.swingx.ModernComponentsRegressionTest
+Running org.jdesktop.swingx.JXTreeTableUnitTest
+Tests run: 27, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 1.521 s -- in org.jdesktop.swingx.JXHeaderTest
+Running org.jdesktop.swingx.JXTreeUnitTest
+Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.942 s -- in org.jdesktop.swingx.JXTitledSeparatorTest
+Running org.jdesktop.swingx.plaf.basic.BasicErrorPaneUITest
+Tests run: 17, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 2.185 s -- in org.jdesktop.swingx.JXTableHeaderTest
+Running org.jdesktop.swingx.plaf.basic.BasicMonthViewUITest
+Running org.jdesktop.swingx.plaf.basic.BasicSearchFieldUITest
+Tests run: 4, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 1.636 s -- in org.jdesktop.swingx.JXTitledPanelTest
+Running org.jdesktop.swingx.plaf.basic.core.ListSortUITest
+Running org.jdesktop.swingx.plaf.BuddyLayoutAndBorderTest
+Tests run: 40, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 1.859 s -- in org.jdesktop.swingx.JXTreeUnitTest
+Running org.jdesktop.swingx.plaf.PromptTextAreaUITest
+Tests run: 4, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 1.079 s -- in org.jdesktop.swingx.plaf.basic.BasicSearchFieldUITest
+Running org.jdesktop.swingx.plaf.basic.core.XListUITest
+Running org.jdesktop.swingx.plaf.PromptTextFieldUITest
+Tests run: 8, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.749 s -- in org.jdesktop.swingx.plaf.PromptTextAreaUITest
+Running org.jdesktop.swingx.plaf.UIResourcesTest
+Running org.jdesktop.swingx.plaf.TextUIWrapperTest
+Tests run: 18, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 2.724 s -- in org.jdesktop.swingx.plaf.basic.BasicErrorPaneUITest
+Running org.jdesktop.swingx.prompt.BuddySupportTest
+Tests run: 11, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.775 s -- in org.jdesktop.swingx.prompt.BuddySupportTest
+Running org.jdesktop.swingx.prompt.PromptSupportTest
+Running org.jdesktop.swingx.renderer.TreeRendererTest
+Running org.jdesktop.swingx.renderer.CellContextTest
+Running org.jdesktop.swingx.renderer.ListRendererTest
+Running org.jdesktop.swingx.renderer.TableRendererTest
+Tests run: 69, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 4.873 s -- in org.jdesktop.swingx.JXTreeTableUnitTest
+Running org.jdesktop.swingx.renderer.HyperlinkProviderTest
+Running org.jdesktop.swingx.renderer.IconValuesTest
+Tests run: 10, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.838 s -- in org.jdesktop.swingx.prompt.PromptSupportTest
+Running org.jdesktop.swingx.renderer.StringValuesTest
+dez. 14, 2026 6:59:12 AM org.jdesktop.swingx.renderer.TableRendererTest testCellContextDropOnColors
+INFORMAÇÕES: background javax.swing.plaf.ColorUIResource[r=210,g=233,b=255]
+dez. 14, 2026 6:59:12 AM org.jdesktop.swingx.renderer.TableRendererTest testCellContextDropOnColors
+INFORMAÇÕES: foreground null
+Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.817 s -- in org.jdesktop.swingx.renderer.IconValuesTest
+Running org.jdesktop.swingx.renderer.RenderingTest
+Running org.jdesktop.swingx.ScrollableSizeHintTest
+Running org.jdesktop.swingx.RootPaneTest
+Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.167 s -- in org.jdesktop.swingx.ScrollableSizeHintTest
+Running org.jdesktop.swingx.rollover.RolloverTest
+Tests run: 4, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.843 s -- in org.jdesktop.swingx.RootPaneTest
+Running org.jdesktop.swingx.search.NativeSearchFieldSupportTest
+Tests run: 4, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 1.038 s -- in org.jdesktop.swingx.rollover.RolloverTest
+Running org.jdesktop.swingx.search.FindTest
+Tests run: 61, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 1.977 s -- in org.jdesktop.swingx.renderer.RenderingTest
+Running org.jdesktop.swingx.search.PatternModelTest
+Running org.jdesktop.swingx.search.SearchableTest
+Running org.jdesktop.swingx.search.RecentSearchesTest
+Tests run: 175, Failures: 1, Errors: 0, Skipped: 0, Time elapsed: 9.932 s <<< FAILURE! -- in org.jdesktop.swingx.JXTableUnitTest
+org.jdesktop.swingx.JXTableUnitTest.testLeadFocusCell -- Time elapsed: 0.651 s <<< FAILURE!
+org.opentest4j.AssertionFailedError: adapter must have focus for leadRow/Column: 9/0 ==> expected: <true> but was: <false>
+	at org.jdesktop.swingx.JXTableUnitTest$16.run(JXTableUnitTest.java:3523)
+	at java.desktop/java.awt.event.InvocationEvent.dispatch(InvocationEvent.java:313)
+	at java.desktop/java.awt.EventQueue.dispatchEventImpl(EventQueue.java:714)
+	at java.desktop/java.awt.EventQueue.dispatchEvent(EventQueue.java:693)
+	at java.desktop/java.awt.EventDispatchThread.pumpOneEventForFilters(EventDispatchThread.java:203)
+	at java.desktop/java.awt.EventDispatchThread.pumpEventsForFilter(EventDispatchThread.java:124)
+	at java.desktop/java.awt.EventDispatchThread.pumpEventsForHierarchy(EventDispatchThread.java:113)
+	at java.desktop/java.awt.EventDispatchThread.pumpEvents(EventDispatchThread.java:109)
+	at java.desktop/java.awt.EventDispatchThread.pumpEvents(EventDispatchThread.java:101)
+	at java.desktop/java.awt.EventDispatchThread.run(EventDispatchThread.java:90)
+
+Tests run: 11, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.422 s -- in org.jdesktop.swingx.search.PatternModelTest
+Running org.jdesktop.swingx.SerializableTest
+Tests run: 72, Failures: 0, Errors: 0, Skipped: 2, Time elapsed: 7.822 s -- in org.jdesktop.swingx.plaf.basic.BasicMonthViewUITest
+Running org.jdesktop.swingx.search.SearchFactoryTest
+Running org.jdesktop.swingx.sort.RowFiltersTest
+Running org.jdesktop.swingx.sort.ListSortControllerTest
+Tests run: 8, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 1.154 s -- in org.jdesktop.swingx.search.RecentSearchesTest
+Running org.jdesktop.swingx.sort.StringValueProviderTest
+Running org.jdesktop.swingx.sort.DefaultSortControllerTest
+Tests run: 22, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.627 s -- in org.jdesktop.swingx.sort.ListSortControllerTest
+Running org.jdesktop.swingx.sort.TableSortControllerTest
+Running org.jdesktop.swingx.table.TableRowHeightControllerTest
+Running org.jdesktop.swingx.table.TableColumnModelTest
+Tests run: 34, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 2.765 s -- in org.jdesktop.swingx.search.FindTest
+Running org.jdesktop.swingx.SwingXUtilitiesTest
+Running org.jdesktop.swingx.table.ColumnControlButtonTest
+Running org.jdesktop.swingx.table.TableUtilitiesTest
+Tests run: 23, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 1.195 s -- in org.jdesktop.swingx.sort.DefaultSortControllerTest
+dez. 14, 2026 6:59:17 AM org.jdesktop.swingx.SerializableTest testTableHeader
+ADVERTÊNCIA: Table header is not serializable on Linux when using Synth or derived LaFs due to javax.swing.plaf.synth.SynthLabelUI being non serializable.
+Tests run: 8, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 1.846 s -- in org.jdesktop.swingx.SerializableTest
+Tests run: 4, Failures: 1, Errors: 0, Skipped: 0, Time elapsed: 0.926 s <<< FAILURE! -- in org.jdesktop.swingx.table.TableRowHeightControllerTest
+org.jdesktop.swingx.table.TableRowHeightControllerTest.testSetModelRewiresModelListeners -- Time elapsed: 0.033 s <<< FAILURE!
+org.opentest4j.AssertionFailedError: expected: <71> but was: <19>
+	at org.jdesktop.swingx.table.TableRowHeightControllerTest$8.run(TableRowHeightControllerTest.java:221)
+	at java.desktop/java.awt.event.InvocationEvent.dispatch(InvocationEvent.java:313)
+	at java.desktop/java.awt.EventQueue.dispatchEventImpl(EventQueue.java:714)
+	at java.desktop/java.awt.EventQueue.dispatchEvent(EventQueue.java:693)
+	at java.desktop/java.awt.EventDispatchThread.pumpOneEventForFilters(EventDispatchThread.java:203)
+	at java.desktop/java.awt.EventDispatchThread.pumpEventsForFilter(EventDispatchThread.java:124)
+	at java.desktop/java.awt.EventDispatchThread.pumpEventsForHierarchy(EventDispatchThread.java:113)
+	at java.desktop/java.awt.EventDispatchThread.pumpEvents(EventDispatchThread.java:109)
+	at java.desktop/java.awt.EventDispatchThread.pumpEvents(EventDispatchThread.java:101)
+	at java.desktop/java.awt.EventDispatchThread.run(EventDispatchThread.java:90)
+
+Running org.jdesktop.swingx.table.ColumnFactoryTest
+Mockito is currently self-attaching to enable the inline-mock-maker. This will no longer work in future releases of the JDK. Please add Mockito as an agent to your build as described in Mockito's documentation: https://javadoc.io/doc/org.mockito/mockito-core/latest/org.mockito/org/mockito/Mockito.html#0.3
+Running org.jdesktop.swingx.table.TableColumnExtTest
+Tests run: 15, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.804 s -- in org.jdesktop.swingx.table.TableUtilitiesTest
+Running org.jdesktop.swingx.table.DatePickerCellEditorTest
+Running org.jdesktop.test.AllReportsTest
+Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.105 s -- in org.jdesktop.test.AllReportsTest
+WARNING: A Java agent has been loaded dynamically (/home/weslei-henrique/.m2/repository/net/bytebuddy/byte-buddy-agent/1.17.7/byte-buddy-agent-1.17.7.jar)
+WARNING: If a serviceability tool is in use, please run with -XX:+EnableDynamicAgentLoading to hide this warning
+WARNING: If a serviceability tool is not in use, please run with -Djdk.instrument.traceUsage for more information
+WARNING: Dynamic loading of agents will be disallowed by default in a future release
+OpenJDK 64-Bit Server VM warning: Sharing is only supported for boot loader classes because bootstrap classpath has been appended
+Tests run: 19, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.390 s -- in org.jdesktop.swingx.table.TableColumnExtTest
+Running org.jdesktop.swingx.table.NumberEditorExtTest
+Tests run: 13, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.733 s -- in org.jdesktop.swingx.table.ColumnFactoryTest
+dez. 14, 2026 6:59:19 AM org.jdesktop.swingx.table.DatePickerCellEditor handleParseException
+GRAVE: Unparseable date: "invalid"
+Tests run: 23, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.556 s -- in org.jdesktop.swingx.table.NumberEditorExtTest
+Running org.jdesktop.swingx.SwingXUtilitiesTest$GetAncestorTest
+Tests run: 0, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 3.644 s -- in org.jdesktop.swingx.SwingXUtilitiesTest
+
+Results:
+
+Failures: 
+  JXTableUnitTest.testLeadFocusCell adapter must have focus for leadRow/Column: 9/0 ==> expected: <true> but was: <false>
+  TableRowHeightControllerTest.testSetModelRewiresModelListeners expected: <71> but was: <19>
+
+Tests run: 2045, Failures: 2, Errors: 0, Skipped: 13
+
+------------------------------------------------------------------------
+Reactor Summary for SwingX 2.3-SNAPSHOT:
+
+SwingX ............................................. SUCCESS [  2.704 s]
+SwingX Maven Support ............................... SUCCESS [  3.101 s]
+SwingX Test Support ................................ SUCCESS [  5.056 s]
+SwingX Commons ..................................... SUCCESS [  2.570 s]
+SwingX AutoComplete ................................ SUCCESS [  2.159 s]
+Action Framework ................................... SUCCESS [  2.172 s]
+SwingX Painter Support ............................. SUCCESS [  6.320 s]
+SwingX Graphics .................................... SUCCESS [  2.435 s]
+SwingX Look and Feel Support ....................... SUCCESS [  2.199 s]
+SwingX Core ........................................ FAILURE [ 30.840 s]
+SwingX Traversal ................................... SKIPPED
+SwingX BeanInfo .................................... SKIPPED
+SwingX FlatLaf Integration ......................... SKIPPED
+SwingX Complete .................................... SKIPPED
+SwingX Demos ....................................... SKIPPED
+SwingXSet .......................................... SKIPPED
+Demo Content ....................................... SKIPPED
+SwingX Demos Runner ................................ SKIPPED
+------------------------------------------------------------------------
+BUILD FAILURE
+------------------------------------------------------------------------
+Total time:  01:02 min
+Finished at: 2026-12-14T06:59:21-04:00
+------------------------------------------------------------------------
+Failed to execute goal org.apache.maven.plugins:maven-surefire-plugin:3.5.5:test (default-test) on project swingx-core: There are test failures.
+
+See /media/weslei-henrique/Projetos/Projetos/swingx-modern/swingx-core/target/surefire-reports for the individual test results.
+See dump files (if any exist) [date].dump, [date]-jvmRun[N].dump and [date].dumpstream.
+-> [Help 1]
+
+To see the full stack trace of the errors, re-run Maven with the -e switch.
+Re-run Maven using the -X switch to enable full debug logging.
+
+For more information about the errors and possible solutions, please read the following articles:
+[Help 1] http://cwiki.apache.org/confluence/display/MAVEN/MojoFailureException
+
+After correcting the problems, you can resume the build with the command
+  mvn <args> -rf :swingx-core

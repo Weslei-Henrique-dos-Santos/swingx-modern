@@ -1,0 +1,24 @@
+package org.jdesktop.swingx.graphics;
+
+import static org.assertj.core.api.Assertions.assertThat;
+import static org.junit.jupiter.api.Assertions.assertThrows;
+import static org.mockito.Mockito.mock;
+
+import java.awt.Composite;
+import org.junit.jupiter.api.Test;
+
+public class FilterCompositeTest {
+	@Test
+	public void checkThrowOnNullComposite() {
+		assertThrows(NullPointerException.class, () -> {
+			new FilterComposite(null);
+		});
+	}
+
+	@Test
+	public void checkUnaryConstructorHasNoFilter() {
+		Composite composite = mock(Composite.class);
+		FilterComposite fc = new FilterComposite(composite);
+		assertThat(fc.getFilter()).isNull();
+	}
+}

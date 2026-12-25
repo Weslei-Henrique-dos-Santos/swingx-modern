@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project-shared-configuration>
+    <!--
+        Portable Apache NetBeans Maven configuration.
+        Java release level (17) is governed by pom.xml (maven.compiler.release=17)
+        so this project opens cleanly on JDK 17, 21, and 26 without machine-specific platform names.
+    -->
+    <properties xmlns="http://www.netbeans.org/ns/maven-properties-data/1">
+        <netbeans.compile.on.save>all</netbeans.compile.on.save>
+    </properties>
+</project-shared-configuration>

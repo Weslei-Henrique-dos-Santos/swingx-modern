@@ -1,0 +1,53 @@
+-J-Duser.language=
+-J-Duser.country=
+@options
+@packages
+--no-fonts
+--add-modules
+ALL-MODULE-PATH
+--module-path
+'/home/weslei-henrique/.m2/repository/com/formdev/flatlaf/3.8/flatlaf-3.8.jar:/media/weslei-henrique/Projetos/Projetos/swingx-modern/swingx-flatlaf/target/swingx-flatlaf-2.3-SNAPSHOT.jar'
+--patch-module
+org.jdesktop.swingx.flatlaf='/media/weslei-henrique/Projetos/Projetos/swingx-modern/swingx-flatlaf/src/main/java:/media/weslei-henrique/Projetos/Projetos/swingx-modern/swingx-flatlaf/target/generated-sources/annotations:/media/weslei-henrique/Projetos/Projetos/swingx-modern/swingx-core/target/swingx-core-2.3-SNAPSHOT.jar:/media/weslei-henrique/Projetos/Projetos/swingx-modern/swingx-autocomplete/target/swingx-autocomplete-2.3-SNAPSHOT.jar:/media/weslei-henrique/Projetos/Projetos/swingx-modern/swingx-common/target/swingx-common-2.3-SNAPSHOT.jar:/media/weslei-henrique/Projetos/Projetos/swingx-modern/swingx-action/target/swingx-action-2.3-SNAPSHOT.jar:/media/weslei-henrique/Projetos/Projetos/swingx-modern/swingx-plaf/target/swingx-plaf-2.3-SNAPSHOT.jar:/media/weslei-henrique/Projetos/Projetos/swingx-modern/swingx-graphics/target/swingx-graphics-2.3-SNAPSHOT.jar:/media/weslei-henrique/Projetos/Projetos/swingx-modern/swingx-painters/target/swingx-painters-2.3-SNAPSHOT.jar:/home/weslei-henrique/.m2/repository/org/kohsuke/metainf-services/metainf-services/1.11/metainf-services-1.11.jar'
+-encoding
+'UTF-8'
+-protected
+-quiet
+--release
+17
+-author
+-bottom
+'Copyright &#169; 2026. All rights reserved.'
+-charset
+'UTF-8'
+-d
+'/media/weslei-henrique/Projetos/Projetos/swingx-modern/swingx-flatlaf/target/reports/apidocs'
+-docencoding
+'UTF-8'
+-Xdoclint:none
+-doctitle
+'SwingX FlatLaf Integration 2.3-SNAPSHOT API'
+-quiet
+-tag
+"impl:m:This implementation:"
+-tag
+"status:t:API Status:"
+-use
+-version
+-windowtitle
+'SwingX FlatLaf Integration 2.3-SNAPSHOT API'
+org.jdesktop.swingx.plaf.flatlaf
+/media/weslei-henrique/Projetos/Projetos/swingx-modern/swingx-flatlaf/target/reports/apidocs/allclasses-index.html = 1797290068472
+/media/weslei-henrique/Projetos/Projetos/swingx-modern/swingx-flatlaf/target/reports/apidocs/allpackages-index.html = 1797290068473
+/media/weslei-henrique/Projetos/Projetos/swingx-modern/swingx-flatlaf/target/reports/apidocs/constant-values.html = 1797290068439
+/media/weslei-henrique/Projetos/Projetos/swingx-modern/swingx-flatlaf/target/reports/apidocs/element-list = 1797290068422
+/media/weslei-henrique/Projetos/Projetos/swingx-modern/swingx-flatlaf/target/reports/apidocs/help-doc.html = 1797290068492
+/media/weslei-henrique/Projetos/Projetos/swingx-modern/swingx-flatlaf/target/reports/apidocs/index-all.html = 1797290068489
+/media/weslei-henrique/Projetos/Projetos/swingx-modern/swingx-flatlaf/target/reports/apidocs/index.html = 1797290068491
+/media/weslei-henrique/Projetos/Projetos/swingx-modern/swingx-flatlaf/target/reports/apidocs/member-search-index.js = 1797290068474
+/media/weslei-henrique/Projetos/Projetos/swingx-modern/swingx-flatlaf/target/reports/apidocs/module-search-index.js = 1797290068473
+/media/weslei-henrique/Projetos/Projetos/swingx-modern/swingx-flatlaf/target/reports/apidocs/overview-tree.html = 1797290068461
+/media/weslei-henrique/Projetos/Projetos/swingx-modern/swingx-flatlaf/target/reports/apidocs/package-search-index.js = 1797290068473
+/media/weslei-henrique/Projetos/Projetos/swingx-modern/swingx-flatlaf/target/reports/apidocs/search.html = 1797290068490
+/media/weslei-henrique/Projetos/Projetos/swingx-modern/swingx-flatlaf/target/reports/apidocs/tag-search-index.js = 1797290068474
+/media/weslei-henrique/Projetos/Projetos/swingx-modern/swingx-flatlaf/target/reports/apidocs/type-search-index.js = 1797290068473
